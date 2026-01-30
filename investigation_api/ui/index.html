@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Investigation Network Graph</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/cytoscape@3.28.0/dist/cytoscape.min.js"></script>
+    <script src="https://unpkg.com/cytoscape-cxtmenu@3.5.0/cytoscape-cxtmenu.js"></script>
+</head>
+<body>
+    <div id="controls">
+        <input type="text" id="target-id" placeholder="Enter Person ID" value="P001">
+        <button id="load-btn">Load Graph</button>
+        <div class="legend">
+            <span class="legend-item"><span class="dot person"></span>Person</span>
+            <span class="legend-item"><span class="dot technical"></span>Technical</span>
+            <span class="legend-item"><span class="dot spatial"></span>Spatial</span>
+        </div>
+    </div>
+    <div id="cy"></div>
+
+    <script src="app.js"></script>
+</body>
+</html>

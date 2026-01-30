@@ -1,0 +1,5 @@
+ID,Name,Status,Start_Date,End_Date,Brief_Details
+101,Project Alpha,New,2025-11-17,,
+102,Project Beta,Active,2025-11-01,,
+103,Project Charlie,Completed,2025-10-01,2025-10-31,Project Completed
+104,Project Delta,Cancelled,2025-09-01,2025-10-15,Cancelled due to reason x

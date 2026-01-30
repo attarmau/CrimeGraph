@@ -1,0 +1,16 @@
+ID,Direct_Relationship,Inverse_Relationship,Remarks
+1,2009,2010,Husband-Wife
+2,2010,2009,Wife-Husband
+3,2016,2017,Girlfriend-Boyfriend
+4,2001,2003,Mother-Son
+5,2002,2003,Father-Son
+6,2001,2004,Mother-Daughter
+7,2002,2004,Father-Daughter
+8,2018,2018,Siblings
+9,2011,2011,Cousin
+10,2019,2019,Classmate
+11,2013,2015,Uncle-Nephew
+12,2020,2020,Friend
+13,2021,2021,Colleagues
+14,2015,2013,Nephew-Uncle
+15,2017,2016,Boyfriend-Girlfriend

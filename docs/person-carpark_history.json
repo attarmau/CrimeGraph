@@ -1,0 +1,62 @@
+{
+    "person_id": "1",
+    "total_records": 7,
+    "history": [
+        {
+            "registration": "SJA8832H",
+            "entry": "2025-11-01 10:00:00",
+            "exit": "2025-11-01 12:23:00",
+            "carpark_name": "12A MARINE TERRACE BREEZE MSCP",
+            "building_name": "MARINE TERRACE BREEZE",
+            "place_address": "12A, MARINE TERRACE, 441012"
+        },
+        {
+            "registration": "SJA8832H",
+            "entry": "2025-11-03 16:32:00",
+            "exit": "2025-11-03 16:59:00",
+            "carpark_name": "47A MARINE CRESCENT GARDENS MSCP",
+            "building_name": "MARINE CRESCENT GARDENS",
+            "place_address": "47A, MARINE CRESCENT, 441047"
+        },
+        {
+            "registration": "SJA8832H",
+            "entry": "2025-11-03 15:00:00",
+            "exit": "2025-11-03 16:33:00",
+            "carpark_name": "16A MARINE TERRACE BREEZE MSCP",
+            "building_name": "MARINE TERRACE BREEZE",
+            "place_address": "16A, MARINE TERRACE, 441016"
+        },
+        {
+            "registration": "SKE2145P",
+            "entry": "2025-11-02 11:44:00",
+            "exit": "2025-11-02 14:20:00",
+            "carpark_name": "16A MARINE TERRACE BREEZE MSCP",
+            "building_name": "MARINE TERRACE BREEZE",
+            "place_address": "16A, MARINE TERRACE, 441016"
+        },
+        {
+            "registration": "SKE2145P",
+            "entry": "2025-11-01 08:01:00",
+            "exit": "2025-11-01 08:20:00",
+            "carpark_name": "WHIZKID PRESCHOOL CENTER PTE LTD MSCP",
+            "building_name": "WHIZKID PRESCHOOL CENTER PTE LTD",
+            "place_address": "89, MARINE PARADE CENTRAL, 440089"
+        },
+        {
+            "registration": "SKE2145P",
+            "entry": "2025-11-02 07:55:00",
+            "exit": "2025-11-02 08:10:00",
+            "carpark_name": "WHIZKID PRESCHOOL CENTER PTE LTD MSCP",
+            "building_name": "WHIZKID PRESCHOOL CENTER PTE LTD",
+            "place_address": "89, MARINE PARADE CENTRAL, 440089"
+        },
+        {
+            "registration": "SKE2145P",
+            "entry": "2025-11-03 08:01:00",
+            "exit": "2025-11-03 08:16:00",
+            "carpark_name": "WHIZKID PRESCHOOL CENTER PTE LTD MSCP",
+            "building_name": "WHIZKID PRESCHOOL CENTER PTE LTD",
+            "place_address": "89, MARINE PARADE CENTRAL, 440089"
+        }
+    ]
+}

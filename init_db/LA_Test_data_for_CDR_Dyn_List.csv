@@ -1,0 +1,78 @@
+ID,Type,Parent_ID,Value
+1001,Race,,Chinese
+1002,Race,,Indian
+1003,Race,,Malay
+1004,Race,,Others
+2001,Relationship,,Mother
+2002,Relationship,,Father
+2003,Relationship,,Son
+2004,Relationship,,Daughter
+2005,Relationship,,GrandMother
+2006,Relationship,,GrandFather
+2007,Relationship,,GrandSon
+2008,Relationship,,GrandDaughter
+2009,Relationship,,Husband
+2010,Relationship,,Wife
+2011,Relationship,,Cousins
+2012,Relationship,,Aunt
+2013,Relationship,,Uncle
+2014,Relationship,,Niece
+2015,Relationship,,Nephew
+2016,Relationship,,Girlfriend
+2017,Relationship,,Boyfriend
+2018,Relationship,,Sibling
+2019,Relationship,,Classmate
+2020,Relationship,,Friend
+2021,Relationship,,Colleague
+3001,Place_Type,,Residential
+3002,Place_Type,,Work
+3003,Place_Type,,Hangout
+4001,Car_Make,,Toyota
+4002,Car_Make,,BYD
+4003,Car_Make,,Honda
+4004,Car_Make,,BMW
+4005,Car_Make,,Audi
+4006,Car_Make,,Kia
+4007,Car_Make,,Tesla
+4008,Car_Make,,Mercedes-Benz
+4009,Car_Make,,Mazda
+4010,Car_Make,,Hyundai
+4011,Car_Make,,Suzuki
+5001,Car_Model,4001,Corolla Cross
+5002,Car_Model,4002,Atto 3
+5003,Car_Model,4003,Civic 1.6
+5004,Car_Model,4001,Corolla Altis
+5005,Car_Model,4004,3 Series 318i
+5006,Car_Model,4005,A3 Sedan
+5007,Car_Model,4006,Cerato
+5008,Car_Model,4007,Model 3
+5009,Car_Model,4008,C-Class C180
+5010,Car_Model,4009,CX-5
+5011,Car_Model,4010,Tucson
+5012,Car_Model,4011,Swift
+6001,Service_Provider,,Singtel
+6002,Service_Provider,,M1
+6003,Service_Provider,6001,Circles.Life
+6004,Service_Provider,6002,Zym Mobile
+6005,Service_Provider,,Starhub
+6006,Service_Provider,,Simba
+6007,Service_Provider,,CMI
+7001,Vehicle,,Driver
+7002,Vehicle,,Owner
+8001,Phone_Make,,Apple
+8002,Phone_Make,,Samsung
+8003,Phone_Make,,Huawei
+8004,Phone_Make,,Oppo
+9001,Phone_Model,8001,iPhone 16
+9002,Phone_Model,8001,iPhone 17
+9003,Phone_Model,8002,Galaxy S24
+9004,Phone_Model,8002,Galaxy Z Fold 7
+9005,Phone_Model,8002,Galaxy S24 Ultra
+9006,Phone_Model,8002,Galaxy S25
+9007,Phone_Model,8002,Galaxy S25 Ultra
+9008,Phone_Model,8003,Honor 9 lite
+9010,Phone_Model,8003,Honor Magic V3
+9011,Phone_Model,8003,Mate XT
+9012,Phone_Model,8004,Reno13
+9013,Phone_Model,8004,Reno6 Pro 5G
+9014,Phone_Model,8001,iPhone 15 Pro Max

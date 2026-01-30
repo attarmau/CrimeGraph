@@ -1,0 +1,14 @@
+{
+    "ListenIP": "0.0.0.0",
+    "ListenPort": "8056",
+    "APP_NAME": "Go Link Analysis Investigation",
+    "API_VERSION": "/api/v1",
+    "APP_LOG": "logs/investigator.log",
+    "RateLimiter": {
+        "MaxRequests": 300,
+        "TimeWindowSeconds": 60
+    },
+    "GremlinHealthCheckIntervalSeconds": 60,
+    "RedisCacheTTLMinutes": 30,
+    "RedisHealthCheckIntervalSeconds": 60
+}

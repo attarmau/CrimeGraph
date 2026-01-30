@@ -1,0 +1,18 @@
+<svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Lines/Edges -->
+  <line x1="6" y1="8" x2="14" y2="13" stroke="#3b82f6" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="14" y1="13" x2="22" y2="6" stroke="#3b82f6" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="6" y1="8" x2="6" y2="19" stroke="#3b82f6" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="6" y1="19" x2="16" y2="24" stroke="#3b82f6" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="16" y1="24" x2="6" y2="29" stroke="#3b82f6" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="16" y1="24" x2="26" y2="26" stroke="#3b82f6" stroke-width="1.5" stroke-linecap="round"/>
+  
+  <!-- Nodes/Vertices -->
+  <circle cx="6" cy="8" r="3" fill="#3b82f6"/>
+  <circle cx="14" cy="13" r="2.5" fill="#3b82f6"/>
+  <circle cx="22" cy="6" r="3" fill="#3b82f6"/>
+  <circle cx="6" cy="19" r="2.5" fill="#3b82f6"/>
+  <circle cx="16" cy="24" r="4" fill="#3b82f6"/>
+  <circle cx="6" cy="29" r="2" fill="#3b82f6"/>
+  <circle cx="26" cy="26" r="2.5" fill="#3b82f6"/>
+</svg>

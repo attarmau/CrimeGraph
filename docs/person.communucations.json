@@ -1,0 +1,3322 @@
+[
+    {
+        "source": {
+            "id": 122896392,
+            "label": "person",
+            "properties": {
+                "Telephone": "88938177",
+                "pg_id": "25",
+                "Name": "Jacqueline Lee Mei Qi"
+            }
+        },
+        "edge": {
+            "id": {
+                "@type": "janusgraph:RelationIdentifier",
+                "@value": {
+                    "relationId": "21hr0h-2163go-off9-5z3c"
+                }
+            },
+            "label": "COMMUNICATED_WITH",
+            "properties": {
+                "imsi": "525055000995308.0",
+                "day_of_call": "Mon",
+                "sub_telco": "SH",
+                "duration_sec": 14,
+                "call_direction": "OG",
+                "imei": "867498060599931.0",
+                "remarks": "",
+                "date_of_call": "12/02/2024",
+                "ans_time": "19:25:29"
+            }
+        },
+        "target": {
+            "id": 278760,
+            "label": "mobile_device",
+            "properties": {
+                "Telephone": "31381211",
+                "pg_id": "31381211",
+                "type": "mobile_device"
+            }
+        }
+    },
+    {
+        "source": {
+            "id": 122896392,
+            "label": "person",
+            "properties": {
+                "Telephone": "88938177",
+                "pg_id": "25",
+                "Name": "Jacqueline Lee Mei Qi"
+            }
+        },
+        "edge": {
+            "id": {
+                "@type": "janusgraph:RelationIdentifier",
+                "@value": {
+                    "relationId": "21hywx-2163go-off9-68g8"
+                }
+            },
+            "label": "COMMUNICATED_WITH",
+            "properties": {
+                "imei": "867498060599931.0",
+                "imsi": "525055000995308.0",
+                "sub_telco": "SH",
+                "ans_time": "19:10:53",
+                "call_direction": "MT",
+                "remarks": "",
+                "day_of_call": "Fri",
+                "date_of_call": "12/04/2024",
+                "duration_sec": 0
+            }
+        },
+        "target": {
+            "id": 290888,
+            "label": "mobile_device",
+            "properties": {
+                "Telephone": "SP Group",
+                "pg_id": "SP Group",
+                "type": "mobile_device"
+            }
+        }
+    },
+    {
+        "source": {
+            "id": 122896392,
+            "label": "person",
+            "properties": {
+                "Telephone": "88938177",
+                "pg_id": "25",
+                "Name": "Jacqueline Lee Mei Qi"
+            }
+        },
+        "edge": {
+            "id": {
+                "@type": "janusgraph:RelationIdentifier",
+                "@value": {
+                    "relationId": "21if41-2163go-off9-6ers"
+                }
+            },
+            "label": "COMMUNICATED_WITH",
+            "properties": {
+                "date_of_call": "13/12/2024",
+                "imei": "867498060599931.0",
+                "imsi": "525055000995308.0",
+                "ans_time": "09:01:09",
+                "day_of_call": "Fri",
+                "sub_telco": "SH",
+                "remarks": "",
+                "duration_sec": 0,
+                "call_direction": "MT"
+            }
+        },
+        "target": {
+            "id": 299080,
+            "label": "mobile_device",
+            "properties": {
+                "Telephone": "OCBC Bank",
+                "pg_id": "OCBC Bank",
+                "type": "mobile_device"
+            }
+        }
+    },
+    {
+        "source": {
+            "id": 122896392,
+            "label": "person",
+            "properties": {
+                "Telephone": "88938177",
+                "pg_id": "25",
+                "Name": "Jacqueline Lee Mei Qi"
+            }
+        },
+        "edge": {
+            "id": {
+                "@type": "janusgraph:RelationIdentifier",
+                "@value": {
+                    "relationId": "21ifi9-2163go-off9-6ers"
+                }
+            },
+            "label": "COMMUNICATED_WITH",
+            "properties": {
+                "imei": "867498060599931.0",
+                "call_direction": "MT",
+                "duration_sec": 0,
+                "sub_telco": "SH",
+                "day_of_call": "Fri",
+                "imsi": "525055000995308.0",
+                "ans_time": "09:01:11",
+                "date_of_call": "13/12/2024",
+                "remarks": ""
+            }
+        },
+        "target": {
+            "id": 299080,
+            "label": "mobile_device",
+            "properties": {
+                "Telephone": "OCBC Bank",
+                "pg_id": "OCBC Bank",
+                "type": "mobile_device"
+            }
+        }
+    },
+    {
+        "source": {
+            "id": 122896392,
+            "label": "person",
+            "properties": {
+                "Telephone": "88938177",
+                "pg_id": "25",
+                "Name": "Jacqueline Lee Mei Qi"
+            }
+        },
+        "edge": {
+            "id": {
+                "@type": "janusgraph:RelationIdentifier",
+                "@value": {
+                    "relationId": "21ifwh-2163go-off9-6ers"
+                }
+            },
+            "label": "COMMUNICATED_WITH",
+            "properties": {
+                "sub_telco": "SH",
+                "duration_sec": 0,
+                "imsi": "525055000995308.0",
+                "date_of_call": "13/12/2024",
+                "call_direction": "MT",
+                "day_of_call": "Fri",
+                "ans_time": "09:01:11",
+                "remarks": "",
+                "imei": "867498060599931.0"
+            }
+        },
+        "target": {
+            "id": 299080,
+            "label": "mobile_device",
+            "properties": {
+                "Telephone": "OCBC Bank",
+                "pg_id": "OCBC Bank",
+                "type": "mobile_device"
+            }
+        }
+    },
+    {
+        "source": {
+            "id": 122896392,
+            "label": "person",
+            "properties": {
+                "Telephone": "88938177",
+                "pg_id": "25",
+                "Name": "Jacqueline Lee Mei Qi"
+            }
+        },
+        "edge": {
+            "id": {
+                "@type": "janusgraph:RelationIdentifier",
+                "@value": {
+                    "relationId": "21igap-2163go-off9-6hxk"
+                }
+            },
+            "label": "COMMUNICATED_WITH",
+            "properties": {
+                "sub_telco": "SH",
+                "duration_sec": 33,
+                "imsi": "525055000995308.0",
+                "date_of_call": "13/12/2024",
+                "call_direction": "IC",
+                "day_of_call": "Fri",
+                "ans_time": "12:01:34",
+                "remarks": "",
+                "imei": "867498060599931.0"
+            }
+        },
+        "target": {
+            "id": 303176,
+            "label": "business_service",
+            "properties": {
+                "Telephone": "66046644",
+                "pg_id": "66046644",
+                "type": "business_service"
+            }
+        }
+    },
+    {
+        "source": {
+            "id": 122896392,
+            "label": "person",
+            "properties": {
+                "Telephone": "88938177",
+                "pg_id": "25",
+                "Name": "Jacqueline Lee Mei Qi"
+            }
+        },
+        "edge": {
+            "id": {
+                "@type": "janusgraph:RelationIdentifier",
+                "@value": {
+                    "relationId": "21hnup-2163go-off9-745c"
+                }
+            },
+            "label": "COMMUNICATED_WITH",
+            "properties": {
+                "imei": "867498060599931.0",
+                "call_direction": "MT",
+                "duration_sec": 0,
+                "sub_telco": "SH",
+                "day_of_call": "Fri",
+                "imsi": "525055000995308.0",
+                "ans_time": "10:50:21",
+                "date_of_call": "12/01/2024",
+                "remarks": ""
+            }
+        },
+        "target": {
+            "id": 331968,
+            "label": "business_service",
+            "properties": {
+                "Telephone": "UOB",
+                "pg_id": "UOB",
+                "type": "business_service"
+            }
+        }
+    },
+    {
+        "source": {
+            "id": 122896392,
+            "label": "person",
+            "properties": {
+                "Telephone": "88938177",
+                "pg_id": "25",
+                "Name": "Jacqueline Lee Mei Qi"
+            }
+        },
+        "edge": {
+            "id": {
+                "@type": "janusgraph:RelationIdentifier",
+                "@value": {
+                    "relationId": "21hq81-2163go-off9-745c"
+                }
+            },
+            "label": "COMMUNICATED_WITH",
+            "properties": {
+                "sub_telco": "SH",
+                "remarks": "",
+                "duration_sec": 0,
+                "call_direction": "MT",
+                "date_of_call": "12/02/2024",
+                "imei": "867498060599931.0",
+                "imsi": "525055000995308.0",
+                "ans_time": "17:37:53",
+                "day_of_call": "Mon"
+            }
+        },
+        "target": {
+            "id": 331968,
+            "label": "business_service",
+            "properties": {
+                "Telephone": "UOB",
+                "pg_id": "UOB",
+                "type": "business_service"
+            }
+        }
+    },
+    {
+        "source": {
+            "id": 122896392,
+            "label": "person",
+            "properties": {
+                "Telephone": "88938177",
+                "pg_id": "25",
+                "Name": "Jacqueline Lee Mei Qi"
+            }
+        },
+        "edge": {
+            "id": {
+                "@type": "janusgraph:RelationIdentifier",
+                "@value": {
+                    "relationId": "21hqm9-2163go-off9-745c"
+                }
+            },
+            "label": "COMMUNICATED_WITH",
+            "properties": {
+                "ans_time": "17:37:53",
+                "date_of_call": "12/02/2024",
+                "remarks": "",
+                "imei": "867498060599931.0",
+                "call_direction": "MT",
+                "duration_sec": 0,
+                "sub_telco": "SH",
+                "day_of_call": "Mon",
+                "imsi": "525055000995308.0"
+            }
+        },
+        "target": {
+            "id": 331968,
+            "label": "business_service",
+            "properties": {
+                "Telephone": "UOB",
+                "pg_id": "UOB",
+                "type": "business_service"
+            }
+        }
+    },
+    {
+        "source": {
+            "id": 122896392,
+            "label": "person",
+            "properties": {
+                "Telephone": "88938177",
+                "pg_id": "25",
+                "Name": "Jacqueline Lee Mei Qi"
+            }
+        },
+        "edge": {
+            "id": {
+                "@type": "janusgraph:RelationIdentifier",
+                "@value": {
+                    "relationId": "21iept-2163go-off9-745c"
+                }
+            },
+            "label": "COMMUNICATED_WITH",
+            "properties": {
+                "imsi": "525055000995308.0",
+                "day_of_call": "Thu",
+                "sub_telco": "SH",
+                "duration_sec": 0,
+                "call_direction": "MT",
+                "imei": "867498060599931.0",
+                "remarks": "",
+                "date_of_call": "12/12/2024",
+                "ans_time": "17:34:55"
+            }
+        },
+        "target": {
+            "id": 331968,
+            "label": "business_service",
+            "properties": {
+                "Telephone": "UOB",
+                "pg_id": "UOB",
+                "type": "business_service"
+            }
+        }
+    },
+    {
+        "source": {
+            "id": 122896392,
+            "label": "person",
+            "properties": {
+                "Telephone": "88938177",
+                "pg_id": "25",
+                "Name": "Jacqueline Lee Mei Qi"
+            }
+        },
+        "edge": {
+            "id": {
+                "@type": "janusgraph:RelationIdentifier",
+                "@value": {
+                    "relationId": "21i03l-2163go-off9-77b4"
+                }
+            },
+            "label": "COMMUNICATED_WITH",
+            "properties": {
+                "imsi": "525055000995308.0",
+                "day_of_call": "Fri",
+                "sub_telco": "SH",
+                "duration_sec": 0,
+                "call_direction": "MT",
+                "imei": "867498060599931.0",
+                "remarks": "",
+                "date_of_call": "12/04/2024",
+                "ans_time": "20:54:07"
+            }
+        },
+        "target": {
+            "id": 336064,
+            "label": "business_service",
+            "properties": {
+                "Telephone": "COURTS",
+                "pg_id": "COURTS",
+                "type": "business_service"
+            }
+        }
+    },
+    {
+        "source": {
+            "id": 122896392,
+            "label": "person",
+            "properties": {
+                "Telephone": "88938177",
+                "pg_id": "25",
+                "Name": "Jacqueline Lee Mei Qi"
+            }
+        },
+        "edge": {
+            "id": {
+                "@type": "janusgraph:RelationIdentifier",
+                "@value": {
+                    "relationId": "21il1d-2163go-off9-77b4"
+                }
+            },
+            "label": "COMMUNICATED_WITH",
+            "properties": {
+                "day_of_call": "Fri",
+                "remarks": "",
+                "call_direction": "MT",
+                "ans_time": "17:39:29",
+                "sub_telco": "SH",
+                "imsi": "525055000995308.0",
+                "imei": "867498060599931.0",
+                "duration_sec": 0,
+                "date_of_call": "13/12/2024"
+            }
+        },
+        "target": {
+            "id": 336064,
+            "label": "business_service",
+            "properties": {
+                "Telephone": "COURTS",
+                "pg_id": "COURTS",
+                "type": "business_service"
+            }
+        }
+    },
+    {
+        "source": {
+            "id": 122896392,
+            "label": "person",
+            "properties": {
+                "Telephone": "88938177",
+                "pg_id": "25",
+                "Name": "Jacqueline Lee Mei Qi"
+            }
+        },
+        "edge": {
+            "id": {
+                "@type": "janusgraph:RelationIdentifier",
+                "@value": {
+                    "relationId": "21hxc1-2163go-off9-7tgo"
+                }
+            },
+            "label": "COMMUNICATED_WITH",
+            "properties": {
+                "sub_telco": "SH",
+                "remarks": "",
+                "duration_sec": 0,
+                "call_direction": "MT",
+                "date_of_call": "12/03/2024",
+                "imei": "867498060599931.0",
+                "imsi": "525055000995308.0",
+                "ans_time": "20:55:41",
+                "day_of_call": "Tue"
+            }
+        },
+        "target": {
+            "id": 364776,
+            "label": "business_service",
+            "properties": {
+                "Telephone": "CHANGI",
+                "pg_id": "CHANGI",
+                "type": "business_service"
+            }
+        }
+    },
+    {
+        "source": {
+            "id": 122896392,
+            "label": "person",
+            "properties": {
+                "Telephone": "88938177",
+                "pg_id": "25",
+                "Name": "Jacqueline Lee Mei Qi"
+            }
+        },
+        "edge": {
+            "id": {
+                "@type": "janusgraph:RelationIdentifier",
+                "@value": {
+                    "relationId": "21i4u9-2163go-off9-7wmg"
+                }
+            },
+            "label": "COMMUNICATED_WITH",
+            "properties": {
+                "duration_sec": 18,
+                "remarks": "",
+                "sub_telco": "SH",
+                "day_of_call": "Sun",
+                "ans_time": "16:58:15",
+                "imsi": "525055000995308.0",
+                "imei": "867498060599931.0",
+                "date_of_call": "12/05/2024",
+                "call_direction": "OG"
+            }
+        },
+        "target": {
+            "id": 368872,
+            "label": "business_service",
+            "properties": {
+                "Telephone": "64782800",
+                "pg_id": "64782800",
+                "type": "business_service"
+            }
+        }
+    },
+    {
+        "source": {
+            "id": 122896392,
+            "label": "person",
+            "properties": {
+                "Telephone": "88938177",
+                "pg_id": "25",
+                "Name": "Jacqueline Lee Mei Qi"
+            }
+        },
+        "edge": {
+            "id": {
+                "@type": "janusgraph:RelationIdentifier",
+                "@value": {
+                    "relationId": "21ik8x-2163go-off9-7zs8"
+                }
+            },
+            "label": "COMMUNICATED_WITH",
+            "properties": {
+                "duration_sec": 105,
+                "remarks": "",
+                "sub_telco": "SH",
+                "day_of_call": "Fri",
+                "ans_time": "17:03:15",
+                "imsi": "525055000995308.0",
+                "imei": "867498060599931.0",
+                "date_of_call": "13/12/2024",
+                "call_direction": "IC"
+            }
+        },
+        "target": {
+            "id": 372968,
+            "label": "mobile_device",
+            "properties": {
+                "Telephone": "88114122",
+                "pg_id": "88114122",
+                "type": "mobile_device"
+            }
+        }
+    },
+    {
+        "source": {
+            "id": 122896392,
+            "label": "person",
+            "properties": {
+                "Telephone": "88938177",
+                "pg_id": "25",
+                "Name": "Jacqueline Lee Mei Qi"
+            }
+        },
+        "edge": {
+            "id": {
+                "@type": "janusgraph:RelationIdentifier",
+                "@value": {
+                    "relationId": "21ikn5-2163go-off9-7zs8"
+                }
+            },
+            "label": "COMMUNICATED_WITH",
+            "properties": {
+                "ans_time": "17:07:04",
+                "day_of_call": "Fri",
+                "call_direction": "OG",
+                "date_of_call": "13/12/2024",
+                "imsi": "525055000995308.0",
+                "duration_sec": 191,
+                "sub_telco": "SH",
+                "imei": "867498060599931.0",
+                "remarks": ""
+            }
+        },
+        "target": {
+            "id": 372968,
+            "label": "mobile_device",
+            "properties": {
+                "Telephone": "88114122",
+                "pg_id": "88114122",
+                "type": "mobile_device"
+            }
+        }
+    },
+    {
+        "source": {
+            "id": 122896392,
+            "label": "person",
+            "properties": {
+                "Telephone": "88938177",
+                "pg_id": "25",
+                "Name": "Jacqueline Lee Mei Qi"
+            }
+        },
+        "edge": {
+            "id": {
+                "@type": "janusgraph:RelationIdentifier",
+                "@value": {
+                    "relationId": "21i7lt-2163go-off9-8fgg"
+                }
+            },
+            "label": "COMMUNICATED_WITH",
+            "properties": {
+                "day_of_call": "Wed",
+                "remarks": "",
+                "call_direction": "IC",
+                "ans_time": "11:53:49",
+                "sub_telco": "SH",
+                "imsi": "525055000995308.0",
+                "imei": "867498060599931.0",
+                "duration_sec": 32,
+                "date_of_call": "12/06/2024"
+            }
+        },
+        "target": {
+            "id": 393280,
+            "label": "mobile_device",
+            "properties": {
+                "Telephone": "98375100",
+                "pg_id": "98375100",
+                "type": "mobile_device"
+            }
+        }
+    },
+    {
+        "source": {
+            "id": 122896392,
+            "label": "person",
+            "properties": {
+                "Telephone": "88938177",
+                "pg_id": "25",
+                "Name": "Jacqueline Lee Mei Qi"
+            }
+        },
+        "edge": {
+            "id": {
+                "@type": "janusgraph:RelationIdentifier",
+                "@value": {
+                    "relationId": "21i96p-2163go-off9-8fgg"
+                }
+            },
+            "label": "COMMUNICATED_WITH",
+            "properties": {
+                "call_direction": "IC",
+                "remarks": "",
+                "day_of_call": "Fri",
+                "date_of_call": "12/07/2024",
+                "duration_sec": 30,
+                "imei": "867498060599931.0",
+                "imsi": "525055000995308.0",
+                "sub_telco": "SH",
+                "ans_time": "21:09:12"
+            }
+        },
+        "target": {
+            "id": 393280,
+            "label": "mobile_device",
+            "properties": {
+                "Telephone": "98375100",
+                "pg_id": "98375100",
+                "type": "mobile_device"
+            }
+        }
+    },
+    {
+        "source": {
+            "id": 122896392,
+            "label": "person",
+            "properties": {
+                "Telephone": "88938177",
+                "pg_id": "25",
+                "Name": "Jacqueline Lee Mei Qi"
+            }
+        },
+        "edge": {
+            "id": {
+                "@type": "janusgraph:RelationIdentifier",
+                "@value": {
+                    "relationId": "21i801-2163go-off9-8im8"
+                }
+            },
+            "label": "COMMUNICATED_WITH",
+            "properties": {
+                "call_direction": "IC",
+                "remarks": "",
+                "day_of_call": "Wed",
+                "date_of_call": "12/06/2024",
+                "duration_sec": 15,
+                "imei": "867498060599931.0",
+                "imsi": "525055000995308.0",
+                "sub_telco": "SH",
+                "ans_time": "14:38:55"
+            }
+        },
+        "target": {
+            "id": 397376,
+            "label": "business_service",
+            "properties": {
+                "Telephone": "63648522",
+                "pg_id": "63648522",
+                "type": "business_service"
+            }
+        }
+    },
+    {
+        "source": {
+            "id": 122896392,
+            "label": "person",
+            "properties": {
+                "Telephone": "88938177",
+                "pg_id": "25",
+                "Name": "Jacqueline Lee Mei Qi"
+            }
+        },
+        "edge": {
+            "id": {
+                "@type": "janusgraph:RelationIdentifier",
+                "@value": {
+                    "relationId": "21i8sh-2163go-off9-8ls0"
+                }
+            },
+            "label": "COMMUNICATED_WITH",
+            "properties": {
+                "ans_time": "13:31:26",
+                "date_of_call": "12/07/2024",
+                "remarks": "",
+                "imei": "867498060599931.0",
+                "call_direction": "OG",
+                "duration_sec": 11,
+                "sub_telco": "SH",
+                "day_of_call": "Fri",
+                "imsi": "525055000995308.0"
+            }
+        },
+        "target": {
+            "id": 401472,
+            "label": "mobile_device",
+            "properties": {
+                "Telephone": "91974122",
+                "pg_id": "91974122",
+                "type": "mobile_device"
+            }
+        }
+    },
+    {
+        "source": {
+            "id": 122896392,
+            "label": "person",
+            "properties": {
+                "Telephone": "88938177",
+                "pg_id": "25",
+                "Name": "Jacqueline Lee Mei Qi"
+            }
+        },
+        "edge": {
+            "id": {
+                "@type": "janusgraph:RelationIdentifier",
+                "@value": {
+                    "relationId": "21hngh-2163go-off9-omcgo"
+                }
+            },
+            "label": "COMMUNICATED_WITH",
+            "properties": {
+                "duration_sec": 0,
+                "sub_telco": "SH",
+                "imei": "867498060599881.0",
+                "remarks": "",
+                "ans_time": "08:09:05",
+                "day_of_call": "Fri",
+                "call_direction": "MT",
+                "date_of_call": "12/01/2024",
+                "imsi": "525055000995308.0"
+            }
+        },
+        "target": {
+            "id": 41353368,
+            "label": "mobile_device",
+            "properties": {
+                "Telephone": "SGPOOLS AC",
+                "pg_id": "SGPOOLS AC",
+                "type": "mobile_device"
+            }
+        }
+    },
+    {
+        "source": {
+            "id": 122896392,
+            "label": "person",
+            "properties": {
+                "Telephone": "88938177",
+                "pg_id": "25",
+                "Name": "Jacqueline Lee Mei Qi"
+            }
+        },
+        "edge": {
+            "id": {
+                "@type": "janusgraph:RelationIdentifier",
+                "@value": {
+                    "relationId": "21im81-2163go-off9-omcgo"
+                }
+            },
+            "label": "COMMUNICATED_WITH",
+            "properties": {
+                "date_of_call": "15/12/2024",
+                "call_direction": "MT",
+                "day_of_call": "Sun",
+                "ans_time": "16:42:57",
+                "remarks": "",
+                "imei": "867498060599931.0",
+                "sub_telco": "SH",
+                "duration_sec": 0,
+                "imsi": "525055000995308.0"
+            }
+        },
+        "target": {
+            "id": 41353368,
+            "label": "mobile_device",
+            "properties": {
+                "Telephone": "SGPOOLS AC",
+                "pg_id": "SGPOOLS AC",
+                "type": "mobile_device"
+            }
+        }
+    },
+    {
+        "source": {
+            "id": 122896392,
+            "label": "person",
+            "properties": {
+                "Telephone": "88938177",
+                "pg_id": "25",
+                "Name": "Jacqueline Lee Mei Qi"
+            }
+        },
+        "edge": {
+            "id": {
+                "@type": "janusgraph:RelationIdentifier",
+                "@value": {
+                    "relationId": "21hptt-2163go-off9-omfmg"
+                }
+            },
+            "label": "COMMUNICATED_WITH",
+            "properties": {
+                "date_of_call": "12/02/2024",
+                "call_direction": "OG",
+                "day_of_call": "Mon",
+                "ans_time": "17:20:07",
+                "remarks": "",
+                "imei": "867498060599931.0",
+                "sub_telco": "SH",
+                "duration_sec": 49,
+                "imsi": "525055000995308.0"
+            }
+        },
+        "target": {
+            "id": 41357464,
+            "label": "mobile_device",
+            "properties": {
+                "Telephone": "96327200",
+                "pg_id": "96327200",
+                "type": "mobile_device"
+            }
+        }
+    },
+    {
+        "source": {
+            "id": 122896392,
+            "label": "person",
+            "properties": {
+                "Telephone": "88938177",
+                "pg_id": "25",
+                "Name": "Jacqueline Lee Mei Qi"
+            }
+        },
+        "edge": {
+            "id": {
+                "@type": "janusgraph:RelationIdentifier",
+                "@value": {
+                    "relationId": "21imm9-2163go-off9-omis8"
+                }
+            },
+            "label": "COMMUNICATED_WITH",
+            "properties": {
+                "date_of_call": "15/12/2024",
+                "imei": "867498060599931.0",
+                "imsi": "525055000995308.0",
+                "ans_time": "17:50:14",
+                "day_of_call": "Sun",
+                "sub_telco": "SH",
+                "remarks": "",
+                "duration_sec": 0,
+                "call_direction": "MT"
+            }
+        },
+        "target": {
+            "id": 41361560,
+            "label": "business_service",
+            "properties": {
+                "Telephone": "innisfree",
+                "pg_id": "innisfree",
+                "type": "business_service"
+            }
+        }
+    },
+    {
+        "source": {
+            "id": 122896392,
+            "label": "person",
+            "properties": {
+                "Telephone": "88938177",
+                "pg_id": "25",
+                "Name": "Jacqueline Lee Mei Qi"
+            }
+        },
+        "edge": {
+            "id": {
+                "@type": "janusgraph:RelationIdentifier",
+                "@value": {
+                    "relationId": "21inep-2163go-off9-omly0"
+                }
+            },
+            "label": "COMMUNICATED_WITH",
+            "properties": {
+                "imei": "867498060599931.0",
+                "call_direction": "MT",
+                "duration_sec": 0,
+                "sub_telco": "SH",
+                "day_of_call": "Mon",
+                "imsi": "525055000995308.0",
+                "ans_time": "09:13:23",
+                "date_of_call": "16/12/2024",
+                "remarks": ""
+            }
+        },
+        "target": {
+            "id": 41365656,
+            "label": "mobile_device",
+            "properties": {
+                "Telephone": "DBS Bank",
+                "pg_id": "DBS Bank",
+                "type": "mobile_device"
+            }
+        }
+    },
+    {
+        "source": {
+            "id": 122896392,
+            "label": "person",
+            "properties": {
+                "Telephone": "88938177",
+                "pg_id": "25",
+                "Name": "Jacqueline Lee Mei Qi"
+            }
+        },
+        "edge": {
+            "id": {
+                "@type": "janusgraph:RelationIdentifier",
+                "@value": {
+                    "relationId": "21iold-2163go-off9-omly0"
+                }
+            },
+            "label": "COMMUNICATED_WITH",
+            "properties": {
+                "remarks": "",
+                "date_of_call": "16/12/2024",
+                "ans_time": "13:24:43",
+                "imsi": "525055000995308.0",
+                "day_of_call": "Mon",
+                "sub_telco": "SH",
+                "duration_sec": 0,
+                "call_direction": "MT",
+                "imei": "867498060599931.0"
+            }
+        },
+        "target": {
+            "id": 41365656,
+            "label": "mobile_device",
+            "properties": {
+                "Telephone": "DBS Bank",
+                "pg_id": "DBS Bank",
+                "type": "mobile_device"
+            }
+        }
+    },
+    {
+        "source": {
+            "id": 122896392,
+            "label": "person",
+            "properties": {
+                "Telephone": "88938177",
+                "pg_id": "25",
+                "Name": "Jacqueline Lee Mei Qi"
+            }
+        },
+        "edge": {
+            "id": {
+                "@type": "janusgraph:RelationIdentifier",
+                "@value": {
+                    "relationId": "21ho8x-2163go-off9-oshlc"
+                }
+            },
+            "label": "COMMUNICATED_WITH",
+            "properties": {
+                "remarks": "",
+                "date_of_call": "12/01/2024",
+                "ans_time": "15:25:53",
+                "imsi": "525055000995308.0",
+                "day_of_call": "Fri",
+                "sub_telco": "SH",
+                "duration_sec": 19,
+                "call_direction": "OG",
+                "imei": "867498060599931.0"
+            }
+        },
+        "target": {
+            "id": 41639952,
+            "label": "mobile_device",
+            "properties": {
+                "Telephone": "91174177",
+                "pg_id": "91174177",
+                "type": "mobile_device"
+            }
+        }
+    },
+    {
+        "source": {
+            "id": 122896392,
+            "label": "person",
+            "properties": {
+                "Telephone": "88938177",
+                "pg_id": "25",
+                "Name": "Jacqueline Lee Mei Qi"
+            }
+        },
+        "edge": {
+            "id": {
+                "@type": "janusgraph:RelationIdentifier",
+                "@value": {
+                    "relationId": "21hon5-2163go-off9-oshlc"
+                }
+            },
+            "label": "COMMUNICATED_WITH",
+            "properties": {
+                "imei": "867498060599931.0",
+                "imsi": "525055000995308.0",
+                "sub_telco": "SH",
+                "ans_time": "16:19:34",
+                "call_direction": "OG",
+                "remarks": "",
+                "day_of_call": "Fri",
+                "date_of_call": "12/01/2024",
+                "duration_sec": 10
+            }
+        },
+        "target": {
+            "id": 41639952,
+            "label": "mobile_device",
+            "properties": {
+                "Telephone": "91174177",
+                "pg_id": "91174177",
+                "type": "mobile_device"
+            }
+        }
+    },
+    {
+        "source": {
+            "id": 122896392,
+            "label": "person",
+            "properties": {
+                "Telephone": "88938177",
+                "pg_id": "25",
+                "Name": "Jacqueline Lee Mei Qi"
+            }
+        },
+        "edge": {
+            "id": {
+                "@type": "janusgraph:RelationIdentifier",
+                "@value": {
+                    "relationId": "21hp1d-2163go-off9-oshlc"
+                }
+            },
+            "label": "COMMUNICATED_WITH",
+            "properties": {
+                "date_of_call": "12/01/2024",
+                "imei": "867498060599931.0",
+                "imsi": "525055000995308.0",
+                "ans_time": "16:15:54",
+                "day_of_call": "Fri",
+                "sub_telco": "SH",
+                "remarks": "",
+                "duration_sec": 20,
+                "call_direction": "IC"
+            }
+        },
+        "target": {
+            "id": 41639952,
+            "label": "mobile_device",
+            "properties": {
+                "Telephone": "91174177",
+                "pg_id": "91174177",
+                "type": "mobile_device"
+            }
+        }
+    },
+    {
+        "source": {
+            "id": 122896392,
+            "label": "person",
+            "properties": {
+                "Telephone": "88938177",
+                "pg_id": "25",
+                "Name": "Jacqueline Lee Mei Qi"
+            }
+        },
+        "edge": {
+            "id": {
+                "@type": "janusgraph:RelationIdentifier",
+                "@value": {
+                    "relationId": "21i8e9-2163go-off9-oshlc"
+                }
+            },
+            "label": "COMMUNICATED_WITH",
+            "properties": {
+                "imsi": "525055000995308.0",
+                "imei": "867498060599931.0",
+                "duration_sec": 25,
+                "date_of_call": "12/07/2024",
+                "day_of_call": "Fri",
+                "remarks": "",
+                "call_direction": "OG",
+                "ans_time": "09:16:35",
+                "sub_telco": "SH"
+            }
+        },
+        "target": {
+            "id": 41639952,
+            "label": "mobile_device",
+            "properties": {
+                "Telephone": "91174177",
+                "pg_id": "91174177",
+                "type": "mobile_device"
+            }
+        }
+    },
+    {
+        "source": {
+            "id": 122896392,
+            "label": "person",
+            "properties": {
+                "Telephone": "88938177",
+                "pg_id": "25",
+                "Name": "Jacqueline Lee Mei Qi"
+            }
+        },
+        "edge": {
+            "id": {
+                "@type": "janusgraph:RelationIdentifier",
+                "@value": {
+                    "relationId": "21hvcx-2163go-off9-oskr4"
+                }
+            },
+            "label": "COMMUNICATED_WITH",
+            "properties": {
+                "ans_time": "16:58:37",
+                "imsi": "525055000995308.0",
+                "imei": "867498060599931.0",
+                "date_of_call": "12/03/2024",
+                "call_direction": "OG",
+                "duration_sec": 28,
+                "remarks": "",
+                "sub_telco": "SH",
+                "day_of_call": "Tue"
+            }
+        },
+        "target": {
+            "id": 41644048,
+            "label": "mobile_device",
+            "properties": {
+                "Telephone": "97594222",
+                "pg_id": "97594222",
+                "type": "mobile_device"
+            }
+        }
+    },
+    {
+        "source": {
+            "id": 122896392,
+            "label": "person",
+            "properties": {
+                "Telephone": "88938177",
+                "pg_id": "25",
+                "Name": "Jacqueline Lee Mei Qi"
+            }
+        },
+        "edge": {
+            "id": {
+                "@type": "janusgraph:RelationIdentifier",
+                "@value": {
+                    "relationId": "21hvr5-2163go-off9-oskr4"
+                }
+            },
+            "label": "COMMUNICATED_WITH",
+            "properties": {
+                "ans_time": "17:03:44",
+                "imsi": "525055000995308.0",
+                "imei": "867498060599931.0",
+                "date_of_call": "12/03/2024",
+                "call_direction": "OG",
+                "duration_sec": 45,
+                "remarks": "",
+                "sub_telco": "SH",
+                "day_of_call": "Tue"
+            }
+        },
+        "target": {
+            "id": 41644048,
+            "label": "mobile_device",
+            "properties": {
+                "Telephone": "97594222",
+                "pg_id": "97594222",
+                "type": "mobile_device"
+            }
+        }
+    },
+    {
+        "source": {
+            "id": 122896392,
+            "label": "person",
+            "properties": {
+                "Telephone": "88938177",
+                "pg_id": "25",
+                "Name": "Jacqueline Lee Mei Qi"
+            }
+        },
+        "edge": {
+            "id": {
+                "@type": "janusgraph:RelationIdentifier",
+                "@value": {
+                    "relationId": "21hw5d-2163go-off9-oskr4"
+                }
+            },
+            "label": "COMMUNICATED_WITH",
+            "properties": {
+                "imsi": "525055000995308.0",
+                "imei": "867498060599931.0",
+                "duration_sec": 146,
+                "date_of_call": "12/03/2024",
+                "day_of_call": "Tue",
+                "remarks": "",
+                "call_direction": "IC",
+                "ans_time": "17:34:27",
+                "sub_telco": "SH"
+            }
+        },
+        "target": {
+            "id": 41644048,
+            "label": "mobile_device",
+            "properties": {
+                "Telephone": "97594222",
+                "pg_id": "97594222",
+                "type": "mobile_device"
+            }
+        }
+    },
+    {
+        "source": {
+            "id": 122896392,
+            "label": "person",
+            "properties": {
+                "Telephone": "88938177",
+                "pg_id": "25",
+                "Name": "Jacqueline Lee Mei Qi"
+            }
+        },
+        "edge": {
+            "id": {
+                "@type": "janusgraph:RelationIdentifier",
+                "@value": {
+                    "relationId": "21hy4h-2163go-off9-oskr4"
+                }
+            },
+            "label": "COMMUNICATED_WITH",
+            "properties": {
+                "date_of_call": "12/04/2024",
+                "imei": "867498060599931.0",
+                "imsi": "525055000995308.0",
+                "ans_time": "17:40:41",
+                "day_of_call": "Fri",
+                "sub_telco": "SH",
+                "remarks": "",
+                "duration_sec": 162,
+                "call_direction": "OG"
+            }
+        },
+        "target": {
+            "id": 41644048,
+            "label": "mobile_device",
+            "properties": {
+                "Telephone": "97594222",
+                "pg_id": "97594222",
+                "type": "mobile_device"
+            }
+        }
+    },
+    {
+        "source": {
+            "id": 122896392,
+            "label": "person",
+            "properties": {
+                "Telephone": "88938177",
+                "pg_id": "25",
+                "Name": "Jacqueline Lee Mei Qi"
+            }
+        },
+        "edge": {
+            "id": {
+                "@type": "janusgraph:RelationIdentifier",
+                "@value": {
+                    "relationId": "21hzb5-2163go-off9-oskr4"
+                }
+            },
+            "label": "COMMUNICATED_WITH",
+            "properties": {
+                "imei": "867498060599931.0",
+                "imsi": "525055000995308.0",
+                "sub_telco": "SH",
+                "ans_time": "19:42:37",
+                "call_direction": "OG",
+                "remarks": "",
+                "day_of_call": "Fri",
+                "date_of_call": "12/04/2024",
+                "duration_sec": 89
+            }
+        },
+        "target": {
+            "id": 41644048,
+            "label": "mobile_device",
+            "properties": {
+                "Telephone": "97594222",
+                "pg_id": "97594222",
+                "type": "mobile_device"
+            }
+        }
+    },
+    {
+        "source": {
+            "id": 122896392,
+            "label": "person",
+            "properties": {
+                "Telephone": "88938177",
+                "pg_id": "25",
+                "Name": "Jacqueline Lee Mei Qi"
+            }
+        },
+        "edge": {
+            "id": {
+                "@type": "janusgraph:RelationIdentifier",
+                "@value": {
+                    "relationId": "21hzpd-2163go-off9-oskr4"
+                }
+            },
+            "label": "COMMUNICATED_WITH",
+            "properties": {
+                "remarks": "",
+                "date_of_call": "12/04/2024",
+                "ans_time": "19:51:24",
+                "imsi": "525055000995308.0",
+                "day_of_call": "Fri",
+                "sub_telco": "SH",
+                "duration_sec": 91,
+                "call_direction": "IC",
+                "imei": "867498060599931.0"
+            }
+        },
+        "target": {
+            "id": 41644048,
+            "label": "mobile_device",
+            "properties": {
+                "Telephone": "97594222",
+                "pg_id": "97594222",
+                "type": "mobile_device"
+            }
+        }
+    },
+    {
+        "source": {
+            "id": 122896392,
+            "label": "person",
+            "properties": {
+                "Telephone": "88938177",
+                "pg_id": "25",
+                "Name": "Jacqueline Lee Mei Qi"
+            }
+        },
+        "edge": {
+            "id": {
+                "@type": "janusgraph:RelationIdentifier",
+                "@value": {
+                    "relationId": "21i0ht-2163go-off9-oskr4"
+                }
+            },
+            "label": "COMMUNICATED_WITH",
+            "properties": {
+                "ans_time": "10:07:27",
+                "day_of_call": "Sun",
+                "call_direction": "OG",
+                "date_of_call": "12/05/2024",
+                "imsi": "525055000995308.0",
+                "duration_sec": 69,
+                "sub_telco": "SH",
+                "imei": "867498060599931.0",
+                "remarks": ""
+            }
+        },
+        "target": {
+            "id": 41644048,
+            "label": "mobile_device",
+            "properties": {
+                "Telephone": "97594222",
+                "pg_id": "97594222",
+                "type": "mobile_device"
+            }
+        }
+    },
+    {
+        "source": {
+            "id": 122896392,
+            "label": "person",
+            "properties": {
+                "Telephone": "88938177",
+                "pg_id": "25",
+                "Name": "Jacqueline Lee Mei Qi"
+            }
+        },
+        "edge": {
+            "id": {
+                "@type": "janusgraph:RelationIdentifier",
+                "@value": {
+                    "relationId": "21i1oh-2163go-off9-oskr4"
+                }
+            },
+            "label": "COMMUNICATED_WITH",
+            "properties": {
+                "imei": "867498060599931.0",
+                "call_direction": "IC",
+                "duration_sec": 16,
+                "sub_telco": "SH",
+                "day_of_call": "Sun",
+                "imsi": "525055000995308.0",
+                "ans_time": "11:26:56",
+                "date_of_call": "12/05/2024",
+                "remarks": ""
+            }
+        },
+        "target": {
+            "id": 41644048,
+            "label": "mobile_device",
+            "properties": {
+                "Telephone": "97594222",
+                "pg_id": "97594222",
+                "type": "mobile_device"
+            }
+        }
+    },
+    {
+        "source": {
+            "id": 122896392,
+            "label": "person",
+            "properties": {
+                "Telephone": "88938177",
+                "pg_id": "25",
+                "Name": "Jacqueline Lee Mei Qi"
+            }
+        },
+        "edge": {
+            "id": {
+                "@type": "janusgraph:RelationIdentifier",
+                "@value": {
+                    "relationId": "21i22p-2163go-off9-oskr4"
+                }
+            },
+            "label": "COMMUNICATED_WITH",
+            "properties": {
+                "sub_telco": "SH",
+                "duration_sec": 18,
+                "imsi": "525055000995308.0",
+                "date_of_call": "12/05/2024",
+                "call_direction": "OG",
+                "day_of_call": "Sun",
+                "ans_time": "11:23:18",
+                "remarks": "",
+                "imei": "867498060599931.0"
+            }
+        },
+        "target": {
+            "id": 41644048,
+            "label": "mobile_device",
+            "properties": {
+                "Telephone": "97594222",
+                "pg_id": "97594222",
+                "type": "mobile_device"
+            }
+        }
+    },
+    {
+        "source": {
+            "id": 122896392,
+            "label": "person",
+            "properties": {
+                "Telephone": "88938177",
+                "pg_id": "25",
+                "Name": "Jacqueline Lee Mei Qi"
+            }
+        },
+        "edge": {
+            "id": {
+                "@type": "janusgraph:RelationIdentifier",
+                "@value": {
+                    "relationId": "21i6td-2163go-off9-oskr4"
+                }
+            },
+            "label": "COMMUNICATED_WITH",
+            "properties": {
+                "date_of_call": "12/05/2024",
+                "call_direction": "OG",
+                "day_of_call": "Sun",
+                "ans_time": "18:23:14",
+                "remarks": "",
+                "imei": "867498060599931.0",
+                "sub_telco": "SH",
+                "duration_sec": 27,
+                "imsi": "525055000995308.0"
+            }
+        },
+        "target": {
+            "id": 41644048,
+            "label": "mobile_device",
+            "properties": {
+                "Telephone": "97594222",
+                "pg_id": "97594222",
+                "type": "mobile_device"
+            }
+        }
+    },
+    {
+        "source": {
+            "id": 122896392,
+            "label": "person",
+            "properties": {
+                "Telephone": "88938177",
+                "pg_id": "25",
+                "Name": "Jacqueline Lee Mei Qi"
+            }
+        },
+        "edge": {
+            "id": {
+                "@type": "janusgraph:RelationIdentifier",
+                "@value": {
+                    "relationId": "21in0h-2163go-off9-oskr4"
+                }
+            },
+            "label": "COMMUNICATED_WITH",
+            "properties": {
+                "ans_time": "07:53:29",
+                "date_of_call": "16/12/2024",
+                "remarks": "",
+                "imei": "867498060599931.0",
+                "call_direction": "OG",
+                "duration_sec": 396,
+                "sub_telco": "SH",
+                "day_of_call": "Mon",
+                "imsi": "525055000995308.0"
+            }
+        },
+        "target": {
+            "id": 41644048,
+            "label": "mobile_device",
+            "properties": {
+                "Telephone": "97594222",
+                "pg_id": "97594222",
+                "type": "mobile_device"
+            }
+        }
+    },
+    {
+        "source": {
+            "id": 122896392,
+            "label": "person",
+            "properties": {
+                "Telephone": "88938177",
+                "pg_id": "25",
+                "Name": "Jacqueline Lee Mei Qi"
+            }
+        },
+        "edge": {
+            "id": {
+                "@type": "janusgraph:RelationIdentifier",
+                "@value": {
+                    "relationId": "21irr5-2163go-off9-oskr4"
+                }
+            },
+            "label": "COMMUNICATED_WITH",
+            "properties": {
+                "duration_sec": 367,
+                "sub_telco": "SH",
+                "imei": "867498060599931.0",
+                "remarks": "",
+                "ans_time": "09:34:43",
+                "day_of_call": "Tue",
+                "call_direction": "IC",
+                "date_of_call": "17/12/2024",
+                "imsi": "525055000995308.0"
+            }
+        },
+        "target": {
+            "id": 41644048,
+            "label": "mobile_device",
+            "properties": {
+                "Telephone": "97594222",
+                "pg_id": "97594222",
+                "type": "mobile_device"
+            }
+        }
+    },
+    {
+        "source": {
+            "id": 122896392,
+            "label": "person",
+            "properties": {
+                "Telephone": "88938177",
+                "pg_id": "25",
+                "Name": "Jacqueline Lee Mei Qi"
+            }
+        },
+        "edge": {
+            "id": {
+                "@type": "janusgraph:RelationIdentifier",
+                "@value": {
+                    "relationId": "21itc1-2163go-off9-oskr4"
+                }
+            },
+            "label": "COMMUNICATED_WITH",
+            "properties": {
+                "imsi": "525055000995308.0",
+                "day_of_call": "Tue",
+                "sub_telco": "SH",
+                "duration_sec": 143,
+                "call_direction": "OG",
+                "imei": "867498060599931.0",
+                "remarks": "",
+                "date_of_call": "17/12/2024",
+                "ans_time": "14:51:24"
+            }
+        },
+        "target": {
+            "id": 41644048,
+            "label": "mobile_device",
+            "properties": {
+                "Telephone": "97594222",
+                "pg_id": "97594222",
+                "type": "mobile_device"
+            }
+        }
+    },
+    {
+        "source": {
+            "id": 122896392,
+            "label": "person",
+            "properties": {
+                "Telephone": "88938177",
+                "pg_id": "25",
+                "Name": "Jacqueline Lee Mei Qi"
+            }
+        },
+        "edge": {
+            "id": {
+                "@type": "janusgraph:RelationIdentifier",
+                "@value": {
+                    "relationId": "21hwxt-2163go-off9-osnww"
+                }
+            },
+            "label": "COMMUNICATED_WITH",
+            "properties": {
+                "call_direction": "OG",
+                "remarks": "",
+                "day_of_call": "Tue",
+                "date_of_call": "12/03/2024",
+                "duration_sec": 74,
+                "imei": "867498060599931.0",
+                "imsi": "525055000995308.0",
+                "sub_telco": "SH",
+                "ans_time": "21:17:35"
+            }
+        },
+        "target": {
+            "id": 41648144,
+            "label": "mobile_device",
+            "properties": {
+                "Telephone": "96678699",
+                "pg_id": "96678699",
+                "type": "mobile_device"
+            }
+        }
+    },
+    {
+        "source": {
+            "id": 122896392,
+            "label": "person",
+            "properties": {
+                "Telephone": "88938177",
+                "pg_id": "25",
+                "Name": "Jacqueline Lee Mei Qi"
+            }
+        },
+        "edge": {
+            "id": {
+                "@type": "janusgraph:RelationIdentifier",
+                "@value": {
+                    "relationId": "21iu4h-2163go-off9-osnww"
+                }
+            },
+            "label": "COMMUNICATED_WITH",
+            "properties": {
+                "sub_telco": "SH",
+                "remarks": "",
+                "duration_sec": 243,
+                "call_direction": "OG",
+                "date_of_call": "17/12/2024",
+                "imei": "867498060599931.0",
+                "imsi": "525055000995308.0",
+                "ans_time": "16:27:20",
+                "day_of_call": "Tue"
+            }
+        },
+        "target": {
+            "id": 41648144,
+            "label": "mobile_device",
+            "properties": {
+                "Telephone": "96678699",
+                "pg_id": "96678699",
+                "type": "mobile_device"
+            }
+        }
+    },
+    {
+        "source": {
+            "id": 122896392,
+            "label": "person",
+            "properties": {
+                "Telephone": "88938177",
+                "pg_id": "25",
+                "Name": "Jacqueline Lee Mei Qi"
+            }
+        },
+        "edge": {
+            "id": {
+                "@type": "janusgraph:RelationIdentifier",
+                "@value": {
+                    "relationId": "21hxq9-2163go-off9-osr2o"
+                }
+            },
+            "label": "COMMUNICATED_WITH",
+            "properties": {
+                "day_of_call": "Fri",
+                "remarks": "",
+                "call_direction": "IC",
+                "ans_time": "10:58:11",
+                "sub_telco": "SH",
+                "imsi": "525055000995308.0",
+                "imei": "867498060599931.0",
+                "duration_sec": 89,
+                "date_of_call": "12/04/2024"
+            }
+        },
+        "target": {
+            "id": 41652240,
+            "label": "business_service",
+            "properties": {
+                "Telephone": "67655000",
+                "pg_id": "67655000",
+                "type": "business_service"
+            }
+        }
+    },
+    {
+        "source": {
+            "id": 122896392,
+            "label": "person",
+            "properties": {
+                "Telephone": "88938177",
+                "pg_id": "25",
+                "Name": "Jacqueline Lee Mei Qi"
+            }
+        },
+        "edge": {
+            "id": {
+                "@type": "janusgraph:RelationIdentifier",
+                "@value": {
+                    "relationId": "21i77l-2163go-off9-osu8g"
+                }
+            },
+            "label": "COMMUNICATED_WITH",
+            "properties": {
+                "duration_sec": 36,
+                "remarks": "",
+                "sub_telco": "SH",
+                "day_of_call": "Sun",
+                "ans_time": "20:32:24",
+                "imsi": "525055000995308.0",
+                "imei": "867498060599931.0",
+                "date_of_call": "12/05/2024",
+                "call_direction": "IC"
+            }
+        },
+        "target": {
+            "id": 41656336,
+            "label": "mobile_device",
+            "properties": {
+                "Telephone": "92380422",
+                "pg_id": "92380422",
+                "type": "mobile_device"
+            }
+        }
+    },
+    {
+        "source": {
+            "id": 122896392,
+            "label": "person",
+            "properties": {
+                "Telephone": "88938177",
+                "pg_id": "25",
+                "Name": "Jacqueline Lee Mei Qi"
+            }
+        },
+        "edge": {
+            "id": {
+                "@type": "janusgraph:RelationIdentifier",
+                "@value": {
+                    "relationId": "21i9kx-2163go-off9-osu8g"
+                }
+            },
+            "label": "COMMUNICATED_WITH",
+            "properties": {
+                "duration_sec": 53,
+                "remarks": "",
+                "sub_telco": "SH",
+                "day_of_call": "Fri",
+                "ans_time": "21:12:47",
+                "imsi": "525055000995308.0",
+                "imei": "867498060599931.0",
+                "date_of_call": "12/07/2024",
+                "call_direction": "IC"
+            }
+        },
+        "target": {
+            "id": 41656336,
+            "label": "mobile_device",
+            "properties": {
+                "Telephone": "92380422",
+                "pg_id": "92380422",
+                "type": "mobile_device"
+            }
+        }
+    },
+    {
+        "source": {
+            "id": 122896392,
+            "label": "person",
+            "properties": {
+                "Telephone": "88938177",
+                "pg_id": "25",
+                "Name": "Jacqueline Lee Mei Qi"
+            }
+        },
+        "edge": {
+            "id": {
+                "@type": "janusgraph:RelationIdentifier",
+                "@value": {
+                    "relationId": "21i9z5-2163go-off9-osu8g"
+                }
+            },
+            "label": "COMMUNICATED_WITH",
+            "properties": {
+                "duration_sec": 19,
+                "remarks": "",
+                "sub_telco": "SH",
+                "day_of_call": "Fri",
+                "ans_time": "21:17:31",
+                "imsi": "525055000995308.0",
+                "imei": "867498060599931.0",
+                "date_of_call": "12/07/2024",
+                "call_direction": "IC"
+            }
+        },
+        "target": {
+            "id": 41656336,
+            "label": "mobile_device",
+            "properties": {
+                "Telephone": "92380422",
+                "pg_id": "92380422",
+                "type": "mobile_device"
+            }
+        }
+    },
+    {
+        "source": {
+            "id": 122896392,
+            "label": "person",
+            "properties": {
+                "Telephone": "88938177",
+                "pg_id": "25",
+                "Name": "Jacqueline Lee Mei Qi"
+            }
+        },
+        "edge": {
+            "id": {
+                "@type": "janusgraph:RelationIdentifier",
+                "@value": {
+                    "relationId": "21ilfl-2163go-off9-osu8g"
+                }
+            },
+            "label": "COMMUNICATED_WITH",
+            "properties": {
+                "sub_telco": "SH",
+                "remarks": "",
+                "duration_sec": 32,
+                "call_direction": "IC",
+                "date_of_call": "13/12/2024",
+                "imei": "867498060599931.0",
+                "imsi": "525055000995308.0",
+                "ans_time": "20:42:13",
+                "day_of_call": "Fri"
+            }
+        },
+        "target": {
+            "id": 41656336,
+            "label": "mobile_device",
+            "properties": {
+                "Telephone": "92380422",
+                "pg_id": "92380422",
+                "type": "mobile_device"
+            }
+        }
+    },
+    {
+        "source": {
+            "id": 122896392,
+            "label": "person",
+            "properties": {
+                "Telephone": "88938177",
+                "pg_id": "25",
+                "Name": "Jacqueline Lee Mei Qi"
+            }
+        },
+        "edge": {
+            "id": {
+                "@type": "janusgraph:RelationIdentifier",
+                "@value": {
+                    "relationId": "21ij29-2163go-off9-osxe8"
+                }
+            },
+            "label": "COMMUNICATED_WITH",
+            "properties": {
+                "day_of_call": "Fri",
+                "remarks": "",
+                "call_direction": "MT",
+                "ans_time": "13:12:56",
+                "sub_telco": "SH",
+                "imsi": "525055000995308.0",
+                "imei": "867498060599931.0",
+                "duration_sec": 0,
+                "date_of_call": "13/12/2024"
+            }
+        },
+        "target": {
+            "id": 41660432,
+            "label": "mobile_device",
+            "properties": {
+                "Telephone": "GABeauty",
+                "pg_id": "GABeauty",
+                "type": "mobile_device"
+            }
+        }
+    },
+    {
+        "source": {
+            "id": 122896392,
+            "label": "person",
+            "properties": {
+                "Telephone": "88938177",
+                "pg_id": "25",
+                "Name": "Jacqueline Lee Mei Qi"
+            }
+        },
+        "edge": {
+            "id": {
+                "@type": "janusgraph:RelationIdentifier",
+                "@value": {
+                    "relationId": "21insx-2163go-off9-osxe8"
+                }
+            },
+            "label": "COMMUNICATED_WITH",
+            "properties": {
+                "imsi": "525055000995308.0",
+                "day_of_call": "Mon",
+                "sub_telco": "SH",
+                "duration_sec": 0,
+                "call_direction": "MT",
+                "imei": "867498060599931.0",
+                "remarks": "",
+                "date_of_call": "16/12/2024",
+                "ans_time": "12:11:00"
+            }
+        },
+        "target": {
+            "id": 41660432,
+            "label": "mobile_device",
+            "properties": {
+                "Telephone": "GABeauty",
+                "pg_id": "GABeauty",
+                "type": "mobile_device"
+            }
+        }
+    },
+    {
+        "source": {
+            "id": 122896392,
+            "label": "person",
+            "properties": {
+                "Telephone": "88938177",
+                "pg_id": "25",
+                "Name": "Jacqueline Lee Mei Qi"
+            }
+        },
+        "edge": {
+            "id": {
+                "@type": "janusgraph:RelationIdentifier",
+                "@value": {
+                    "relationId": "21isjl-2163go-off9-ot0k0"
+                }
+            },
+            "label": "COMMUNICATED_WITH",
+            "properties": {
+                "imsi": "525055000995308.0",
+                "day_of_call": "Tue",
+                "sub_telco": "SH",
+                "duration_sec": 22,
+                "call_direction": "OG",
+                "imei": "867498060599931.0",
+                "remarks": "",
+                "date_of_call": "17/12/2024",
+                "ans_time": "12:00:22"
+            }
+        },
+        "target": {
+            "id": 41664528,
+            "label": "business_service",
+            "properties": {
+                "Telephone": "69806877",
+                "pg_id": "69806877",
+                "type": "business_service"
+            }
+        }
+    },
+    {
+        "source": {
+            "id": 122896392,
+            "label": "person",
+            "properties": {
+                "Telephone": "88938177",
+                "pg_id": "25",
+                "Name": "Jacqueline Lee Mei Qi"
+            }
+        },
+        "edge": {
+            "id": {
+                "@type": "janusgraph:RelationIdentifier",
+                "@value": {
+                    "relationId": "21ivpd-2163go-off9-ot3ps"
+                }
+            },
+            "label": "COMMUNICATED_WITH",
+            "properties": {
+                "ans_time": "23:01:48",
+                "date_of_call": "17/12/2024",
+                "remarks": "",
+                "imei": "867498060599931.0",
+                "call_direction": "OG",
+                "duration_sec": 83,
+                "sub_telco": "SH",
+                "day_of_call": "Tue",
+                "imsi": "525055000995308.0"
+            }
+        },
+        "target": {
+            "id": 41668624,
+            "label": "mobile_device",
+            "properties": {
+                "Telephone": "98370255",
+                "pg_id": "98370255",
+                "type": "mobile_device"
+            }
+        }
+    },
+    {
+        "source": {
+            "id": 122896392,
+            "label": "person",
+            "properties": {
+                "Telephone": "88938177",
+                "pg_id": "25",
+                "Name": "Jacqueline Lee Mei Qi"
+            }
+        },
+        "edge": {
+            "id": {
+                "@type": "janusgraph:RelationIdentifier",
+                "@value": {
+                    "relationId": "21hpfl-2163go-off9-1czqhs"
+                }
+            },
+            "label": "COMMUNICATED_WITH",
+            "properties": {
+                "sub_telco": "SH",
+                "remarks": "",
+                "duration_sec": 51,
+                "call_direction": "IC",
+                "date_of_call": "12/02/2024",
+                "imei": "867498060599931.0",
+                "imsi": "525055000995308.0",
+                "ans_time": "10:09:00",
+                "day_of_call": "Mon"
+            }
+        },
+        "target": {
+            "id": 82288864,
+            "label": "mobile_device",
+            "properties": {
+                "Telephone": "92377888",
+                "pg_id": "92377888",
+                "type": "mobile_device"
+            }
+        }
+    },
+    {
+        "source": {
+            "id": 122896392,
+            "label": "person",
+            "properties": {
+                "Telephone": "88938177",
+                "pg_id": "25",
+                "Name": "Jacqueline Lee Mei Qi"
+            }
+        },
+        "edge": {
+            "id": {
+                "@type": "janusgraph:RelationIdentifier",
+                "@value": {
+                    "relationId": "21iozl-2163go-off9-1cztnk"
+                }
+            },
+            "label": "COMMUNICATED_WITH",
+            "properties": {
+                "sub_telco": "SH",
+                "duration_sec": 43,
+                "imsi": "525055000995308.0",
+                "date_of_call": "16/12/2024",
+                "call_direction": "OG",
+                "day_of_call": "Mon",
+                "ans_time": "14:41:20",
+                "remarks": "",
+                "imei": "867498060599931.0"
+            }
+        },
+        "target": {
+            "id": 82292960,
+            "label": "mobile_device",
+            "properties": {
+                "Telephone": "89229199",
+                "pg_id": "89229199",
+                "type": "mobile_device"
+            }
+        }
+    },
+    {
+        "source": {
+            "id": 122896392,
+            "label": "person",
+            "properties": {
+                "Telephone": "88938177",
+                "pg_id": "25",
+                "Name": "Jacqueline Lee Mei Qi"
+            }
+        },
+        "edge": {
+            "id": {
+                "@type": "janusgraph:RelationIdentifier",
+                "@value": {
+                    "relationId": "21i58h-2163go-off9-21crtk"
+                }
+            },
+            "label": "COMMUNICATED_WITH",
+            "properties": {
+                "sub_telco": "SH",
+                "duration_sec": 0,
+                "imsi": "525055000995308.0",
+                "date_of_call": "12/05/2024",
+                "call_direction": "MT",
+                "day_of_call": "Sun",
+                "ans_time": "15:57:46",
+                "remarks": "",
+                "imei": "867498060599931.0"
+            }
+        },
+        "target": {
+            "id": 123207896,
+            "label": "mobile_device",
+            "properties": {
+                "Telephone": "gov.sg",
+                "pg_id": "gov.sg",
+                "type": "mobile_device"
+            }
+        }
+    },
+    {
+        "source": {
+            "id": 122896392,
+            "label": "person",
+            "properties": {
+                "Telephone": "88938177",
+                "pg_id": "25",
+                "Name": "Jacqueline Lee Mei Qi"
+            }
+        },
+        "edge": {
+            "id": {
+                "@type": "janusgraph:RelationIdentifier",
+                "@value": {
+                    "relationId": "21i6f5-2163go-off9-21crtk"
+                }
+            },
+            "label": "COMMUNICATED_WITH",
+            "properties": {
+                "ans_time": "15:57:47",
+                "day_of_call": "Sun",
+                "call_direction": "MT",
+                "date_of_call": "12/05/2024",
+                "imsi": "525055000995308.0",
+                "duration_sec": 0,
+                "sub_telco": "SH",
+                "imei": "867498060599931.0",
+                "remarks": ""
+            }
+        },
+        "target": {
+            "id": 123207896,
+            "label": "mobile_device",
+            "properties": {
+                "Telephone": "gov.sg",
+                "pg_id": "gov.sg",
+                "type": "mobile_device"
+            }
+        }
+    },
+    {
+        "source": {
+            "id": 122896392,
+            "label": "person",
+            "properties": {
+                "Telephone": "88938177",
+                "pg_id": "25",
+                "Name": "Jacqueline Lee Mei Qi"
+            }
+        },
+        "edge": {
+            "id": {
+                "@type": "janusgraph:RelationIdentifier",
+                "@value": {
+                    "relationId": "21is5d-2163go-off9-21crtk"
+                }
+            },
+            "label": "COMMUNICATED_WITH",
+            "properties": {
+                "imei": "867498060599931.0",
+                "call_direction": "MT",
+                "duration_sec": 0,
+                "sub_telco": "SH",
+                "day_of_call": "Tue",
+                "imsi": "525055000995308.0",
+                "ans_time": "11:23:54",
+                "date_of_call": "17/12/2024",
+                "remarks": ""
+            }
+        },
+        "target": {
+            "id": 123207896,
+            "label": "mobile_device",
+            "properties": {
+                "Telephone": "gov.sg",
+                "pg_id": "gov.sg",
+                "type": "mobile_device"
+            }
+        }
+    },
+    {
+        "source": {
+            "id": 122896392,
+            "label": "person",
+            "properties": {
+                "Telephone": "88938177",
+                "pg_id": "25",
+                "Name": "Jacqueline Lee Mei Qi"
+            }
+        },
+        "edge": {
+            "id": {
+                "@type": "janusgraph:RelationIdentifier",
+                "@value": {
+                    "relationId": "21isxt-2163go-off9-21crtk"
+                }
+            },
+            "label": "COMMUNICATED_WITH",
+            "properties": {
+                "imei": "867498060599931.0",
+                "imsi": "525055000995308.0",
+                "sub_telco": "SH",
+                "ans_time": "12:23:59",
+                "call_direction": "MT",
+                "remarks": "",
+                "day_of_call": "Tue",
+                "date_of_call": "17/12/2024",
+                "duration_sec": 0
+            }
+        },
+        "target": {
+            "id": 123207896,
+            "label": "mobile_device",
+            "properties": {
+                "Telephone": "gov.sg",
+                "pg_id": "gov.sg",
+                "type": "mobile_device"
+            }
+        }
+    },
+    {
+        "source": {
+            "id": 122896392,
+            "label": "person",
+            "properties": {
+                "Telephone": "88938177",
+                "pg_id": "25",
+                "Name": "Jacqueline Lee Mei Qi"
+            }
+        },
+        "edge": {
+            "id": {
+                "@type": "janusgraph:RelationIdentifier",
+                "@value": {
+                    "relationId": "21htdt-2163go-off9-21damg"
+                }
+            },
+            "label": "COMMUNICATED_WITH",
+            "properties": {
+                "imei": "867498060599931.0",
+                "imsi": "525055000995308.0",
+                "sub_telco": "SH",
+                "ans_time": "10:23:16",
+                "call_direction": "IC",
+                "remarks": "",
+                "day_of_call": "Tue",
+                "date_of_call": "12/03/2024",
+                "duration_sec": 68
+            }
+        },
+        "target": {
+            "id": 123232264,
+            "label": "mobile_device",
+            "properties": {
+                "Telephone": "90923522",
+                "pg_id": "90923522",
+                "type": "mobile_device"
+            }
+        }
+    },
+    {
+        "source": {
+            "id": 122896392,
+            "label": "person",
+            "properties": {
+                "Telephone": "88938177",
+                "pg_id": "25",
+                "Name": "Jacqueline Lee Mei Qi"
+            }
+        },
+        "edge": {
+            "id": {
+                "@type": "janusgraph:RelationIdentifier",
+                "@value": {
+                    "relationId": "21hts1-2163go-off9-21damg"
+                }
+            },
+            "label": "COMMUNICATED_WITH",
+            "properties": {
+                "imsi": "525055000995308.0",
+                "imei": "867498060599931.0",
+                "duration_sec": 47,
+                "date_of_call": "12/03/2024",
+                "day_of_call": "Tue",
+                "remarks": "",
+                "call_direction": "OG",
+                "ans_time": "11:33:58",
+                "sub_telco": "SH"
+            }
+        },
+        "target": {
+            "id": 123232264,
+            "label": "mobile_device",
+            "properties": {
+                "Telephone": "90923522",
+                "pg_id": "90923522",
+                "type": "mobile_device"
+            }
+        }
+    },
+    {
+        "source": {
+            "id": 122896392,
+            "label": "person",
+            "properties": {
+                "Telephone": "88938177",
+                "pg_id": "25",
+                "Name": "Jacqueline Lee Mei Qi"
+            }
+        },
+        "edge": {
+            "id": {
+                "@type": "janusgraph:RelationIdentifier",
+                "@value": {
+                    "relationId": "21hu69-2163go-off9-21damg"
+                }
+            },
+            "label": "COMMUNICATED_WITH",
+            "properties": {
+                "duration_sec": 34,
+                "sub_telco": "SH",
+                "imei": "867498060599931.0",
+                "remarks": "",
+                "ans_time": "14:39:30",
+                "day_of_call": "Tue",
+                "call_direction": "IC",
+                "date_of_call": "12/03/2024",
+                "imsi": "525055000995308.0"
+            }
+        },
+        "target": {
+            "id": 123232264,
+            "label": "mobile_device",
+            "properties": {
+                "Telephone": "90923522",
+                "pg_id": "90923522",
+                "type": "mobile_device"
+            }
+        }
+    },
+    {
+        "source": {
+            "id": 122896392,
+            "label": "person",
+            "properties": {
+                "Telephone": "88938177",
+                "pg_id": "25",
+                "Name": "Jacqueline Lee Mei Qi"
+            }
+        },
+        "edge": {
+            "id": {
+                "@type": "janusgraph:RelationIdentifier",
+                "@value": {
+                    "relationId": "21hukh-2163go-off9-21damg"
+                }
+            },
+            "label": "COMMUNICATED_WITH",
+            "properties": {
+                "ans_time": "15:15:14",
+                "imsi": "525055000995308.0",
+                "imei": "867498060599931.0",
+                "date_of_call": "12/03/2024",
+                "call_direction": "IC",
+                "duration_sec": 30,
+                "remarks": "",
+                "sub_telco": "SH",
+                "day_of_call": "Tue"
+            }
+        },
+        "target": {
+            "id": 123232264,
+            "label": "mobile_device",
+            "properties": {
+                "Telephone": "90923522",
+                "pg_id": "90923522",
+                "type": "mobile_device"
+            }
+        }
+    },
+    {
+        "source": {
+            "id": 122896392,
+            "label": "person",
+            "properties": {
+                "Telephone": "88938177",
+                "pg_id": "25",
+                "Name": "Jacqueline Lee Mei Qi"
+            }
+        },
+        "edge": {
+            "id": {
+                "@type": "janusgraph:RelationIdentifier",
+                "@value": {
+                    "relationId": "21huyp-2163go-off9-21damg"
+                }
+            },
+            "label": "COMMUNICATED_WITH",
+            "properties": {
+                "ans_time": "16:38:30",
+                "imsi": "525055000995308.0",
+                "imei": "867498060599931.0",
+                "date_of_call": "12/03/2024",
+                "call_direction": "IC",
+                "duration_sec": 16,
+                "remarks": "",
+                "sub_telco": "SH",
+                "day_of_call": "Tue"
+            }
+        },
+        "target": {
+            "id": 123232264,
+            "label": "mobile_device",
+            "properties": {
+                "Telephone": "90923522",
+                "pg_id": "90923522",
+                "type": "mobile_device"
+            }
+        }
+    },
+    {
+        "source": {
+            "id": 122896392,
+            "label": "person",
+            "properties": {
+                "Telephone": "88938177",
+                "pg_id": "25",
+                "Name": "Jacqueline Lee Mei Qi"
+            }
+        },
+        "edge": {
+            "id": {
+                "@type": "janusgraph:RelationIdentifier",
+                "@value": {
+                    "relationId": "21hwjl-2163go-off9-21damg"
+                }
+            },
+            "label": "COMMUNICATED_WITH",
+            "properties": {
+                "date_of_call": "12/03/2024",
+                "imei": "867498060599931.0",
+                "imsi": "525055000995308.0",
+                "ans_time": "19:15:22",
+                "day_of_call": "Tue",
+                "sub_telco": "SH",
+                "remarks": "",
+                "duration_sec": 13,
+                "call_direction": "IC"
+            }
+        },
+        "target": {
+            "id": 123232264,
+            "label": "mobile_device",
+            "properties": {
+                "Telephone": "90923522",
+                "pg_id": "90923522",
+                "type": "mobile_device"
+            }
+        }
+    },
+    {
+        "source": {
+            "id": 122896392,
+            "label": "person",
+            "properties": {
+                "Telephone": "88938177",
+                "pg_id": "25",
+                "Name": "Jacqueline Lee Mei Qi"
+            }
+        },
+        "edge": {
+            "id": {
+                "@type": "janusgraph:RelationIdentifier",
+                "@value": {
+                    "relationId": "21hyip-2163go-off9-21damg"
+                }
+            },
+            "label": "COMMUNICATED_WITH",
+            "properties": {
+                "imsi": "525055000995308.0",
+                "imei": "867498060599931.0",
+                "duration_sec": 111,
+                "date_of_call": "12/04/2024",
+                "day_of_call": "Fri",
+                "remarks": "",
+                "call_direction": "IC",
+                "ans_time": "19:20:23",
+                "sub_telco": "SH"
+            }
+        },
+        "target": {
+            "id": 123232264,
+            "label": "mobile_device",
+            "properties": {
+                "Telephone": "90923522",
+                "pg_id": "90923522",
+                "type": "mobile_device"
+            }
+        }
+    },
+    {
+        "source": {
+            "id": 122896392,
+            "label": "person",
+            "properties": {
+                "Telephone": "88938177",
+                "pg_id": "25",
+                "Name": "Jacqueline Lee Mei Qi"
+            }
+        },
+        "edge": {
+            "id": {
+                "@type": "janusgraph:RelationIdentifier",
+                "@value": {
+                    "relationId": "21i60x-2163go-off9-21damg"
+                }
+            },
+            "label": "COMMUNICATED_WITH",
+            "properties": {
+                "remarks": "",
+                "date_of_call": "12/05/2024",
+                "ans_time": "17:06:11",
+                "imsi": "525055000995308.0",
+                "day_of_call": "Sun",
+                "sub_telco": "SH",
+                "duration_sec": 16,
+                "call_direction": "OG",
+                "imei": "867498060599931.0"
+            }
+        },
+        "target": {
+            "id": 123232264,
+            "label": "mobile_device",
+            "properties": {
+                "Telephone": "90923522",
+                "pg_id": "90923522",
+                "type": "mobile_device"
+            }
+        }
+    },
+    {
+        "source": {
+            "id": 122896392,
+            "label": "person",
+            "properties": {
+                "Telephone": "88938177",
+                "pg_id": "25",
+                "Name": "Jacqueline Lee Mei Qi"
+            }
+        },
+        "edge": {
+            "id": {
+                "@type": "janusgraph:RelationIdentifier",
+                "@value": {
+                    "relationId": "21i4g1-2163go-off9-21dds8"
+                }
+            },
+            "label": "COMMUNICATED_WITH",
+            "properties": {
+                "remarks": "",
+                "date_of_call": "12/05/2024",
+                "ans_time": "13:07:20",
+                "imsi": "525055000995308.0",
+                "day_of_call": "Sun",
+                "sub_telco": "SH",
+                "duration_sec": 16,
+                "call_direction": "IC",
+                "imei": "867498060599931.0"
+            }
+        },
+        "target": {
+            "id": 123236360,
+            "label": "mobile_device",
+            "properties": {
+                "Telephone": "91828811",
+                "pg_id": "91828811",
+                "type": "mobile_device"
+            }
+        }
+    },
+    {
+        "source": {
+            "id": 122896392,
+            "label": "person",
+            "properties": {
+                "Telephone": "88938177",
+                "pg_id": "25",
+                "Name": "Jacqueline Lee Mei Qi"
+            }
+        },
+        "edge": {
+            "id": {
+                "@type": "janusgraph:RelationIdentifier",
+                "@value": {
+                    "relationId": "21i5mp-2163go-off9-21dds8"
+                }
+            },
+            "label": "COMMUNICATED_WITH",
+            "properties": {
+                "imei": "867498060599931.0",
+                "imsi": "525055000995308.0",
+                "sub_telco": "SH",
+                "ans_time": "16:13:35",
+                "call_direction": "IC",
+                "remarks": "",
+                "day_of_call": "Sun",
+                "date_of_call": "12/05/2024",
+                "duration_sec": 19
+            }
+        },
+        "target": {
+            "id": 123236360,
+            "label": "mobile_device",
+            "properties": {
+                "Telephone": "91828811",
+                "pg_id": "91828811",
+                "type": "mobile_device"
+            }
+        }
+    },
+    {
+        "source": {
+            "id": 122896392,
+            "label": "person",
+            "properties": {
+                "Telephone": "88938177",
+                "pg_id": "25",
+                "Name": "Jacqueline Lee Mei Qi"
+            }
+        },
+        "edge": {
+            "id": {
+                "@type": "janusgraph:RelationIdentifier",
+                "@value": {
+                    "relationId": "21iio1-2163go-off9-21dgy0"
+                }
+            },
+            "label": "COMMUNICATED_WITH",
+            "properties": {
+                "date_of_call": "13/12/2024",
+                "imei": "867498060599931.0",
+                "imsi": "525055000995308.0",
+                "ans_time": "12:06:57",
+                "day_of_call": "Fri",
+                "sub_telco": "SH",
+                "remarks": "",
+                "duration_sec": 33,
+                "call_direction": "IC"
+            }
+        },
+        "target": {
+            "id": 123240456,
+            "label": "mobile_device",
+            "properties": {
+                "Telephone": "86884577",
+                "pg_id": "86884577",
+                "type": "mobile_device"
+            }
+        }
+    },
+    {
+        "source": {
+            "id": 122896392,
+            "label": "person",
+            "properties": {
+                "Telephone": "88938177",
+                "pg_id": "25",
+                "Name": "Jacqueline Lee Mei Qi"
+            }
+        },
+        "edge": {
+            "id": {
+                "@type": "janusgraph:RelationIdentifier",
+                "@value": {
+                    "relationId": "21ijgh-2163go-off9-21dgy0"
+                }
+            },
+            "label": "COMMUNICATED_WITH",
+            "properties": {
+                "ans_time": "13:39:26",
+                "date_of_call": "13/12/2024",
+                "remarks": "",
+                "imei": "867498060599931.0",
+                "call_direction": "OG",
+                "duration_sec": 34,
+                "sub_telco": "SH",
+                "day_of_call": "Fri",
+                "imsi": "525055000995308.0"
+            }
+        },
+        "target": {
+            "id": 123240456,
+            "label": "mobile_device",
+            "properties": {
+                "Telephone": "86884577",
+                "pg_id": "86884577",
+                "type": "mobile_device"
+            }
+        }
+    },
+    {
+        "source": {
+            "id": 122896392,
+            "label": "person",
+            "properties": {
+                "Telephone": "88938177",
+                "pg_id": "25",
+                "Name": "Jacqueline Lee Mei Qi"
+            }
+        },
+        "edge": {
+            "id": {
+                "@type": "janusgraph:RelationIdentifier",
+                "@value": {
+                    "relationId": "21ijup-2163go-off9-21dgy0"
+                }
+            },
+            "label": "COMMUNICATED_WITH",
+            "properties": {
+                "date_of_call": "13/12/2024",
+                "call_direction": "OG",
+                "day_of_call": "Fri",
+                "ans_time": "14:22:10",
+                "remarks": "",
+                "imei": "867498060599931.0",
+                "sub_telco": "SH",
+                "duration_sec": 15,
+                "imsi": "525055000995308.0"
+            }
+        },
+        "target": {
+            "id": 123240456,
+            "label": "mobile_device",
+            "properties": {
+                "Telephone": "86884577",
+                "pg_id": "86884577",
+                "type": "mobile_device"
+            }
+        }
+    },
+    {
+        "source": {
+            "id": 122896392,
+            "label": "person",
+            "properties": {
+                "Telephone": "88938177",
+                "pg_id": "25",
+                "Name": "Jacqueline Lee Mei Qi"
+            }
+        },
+        "edge": {
+            "id": {
+                "@type": "janusgraph:RelationIdentifier",
+                "@value": {
+                    "relationId": "21iltt-2163go-off9-21dgy0"
+                }
+            },
+            "label": "COMMUNICATED_WITH",
+            "properties": {
+                "date_of_call": "14/12/2024",
+                "call_direction": "OG",
+                "day_of_call": "Sat",
+                "ans_time": "16:43:47",
+                "remarks": "",
+                "imei": "867498060599931.0",
+                "sub_telco": "SH",
+                "duration_sec": 55,
+                "imsi": "525055000995308.0"
+            }
+        },
+        "target": {
+            "id": 123240456,
+            "label": "mobile_device",
+            "properties": {
+                "Telephone": "86884577",
+                "pg_id": "86884577",
+                "type": "mobile_device"
+            }
+        }
+    },
+    {
+        "source": {
+            "id": 122896392,
+            "label": "person",
+            "properties": {
+                "Telephone": "88938177",
+                "pg_id": "25",
+                "Name": "Jacqueline Lee Mei Qi"
+            }
+        },
+        "edge": {
+            "id": {
+                "@type": "janusgraph:RelationIdentifier",
+                "@value": {
+                    "relationId": "21itq9-2163go-off9-21dgy0"
+                }
+            },
+            "label": "COMMUNICATED_WITH",
+            "properties": {
+                "ans_time": "15:57:14",
+                "date_of_call": "17/12/2024",
+                "remarks": "",
+                "imei": "867498060599931.0",
+                "call_direction": "OG",
+                "duration_sec": 38,
+                "sub_telco": "SH",
+                "day_of_call": "Tue",
+                "imsi": "525055000995308.0"
+            }
+        },
+        "target": {
+            "id": 123240456,
+            "label": "mobile_device",
+            "properties": {
+                "Telephone": "86884577",
+                "pg_id": "86884577",
+                "type": "mobile_device"
+            }
+        }
+    },
+    {
+        "source": {
+            "id": 122896392,
+            "label": "person",
+            "properties": {
+                "Telephone": "88938177",
+                "pg_id": "25",
+                "Name": "Jacqueline Lee Mei Qi"
+            }
+        },
+        "edge": {
+            "id": {
+                "@type": "janusgraph:RelationIdentifier",
+                "@value": {
+                    "relationId": "21iuip-2163go-off9-21dgy0"
+                }
+            },
+            "label": "COMMUNICATED_WITH",
+            "properties": {
+                "sub_telco": "SH",
+                "remarks": "",
+                "duration_sec": 0,
+                "call_direction": "OG",
+                "date_of_call": "17/12/2024",
+                "imei": "867498060599931.0",
+                "imsi": "525055000995308.0",
+                "ans_time": "18:50:34",
+                "day_of_call": "Tue"
+            }
+        },
+        "target": {
+            "id": 123240456,
+            "label": "mobile_device",
+            "properties": {
+                "Telephone": "86884577",
+                "pg_id": "86884577",
+                "type": "mobile_device"
+            }
+        }
+    },
+    {
+        "source": {
+            "id": 122896392,
+            "label": "person",
+            "properties": {
+                "Telephone": "88938177",
+                "pg_id": "25",
+                "Name": "Jacqueline Lee Mei Qi"
+            }
+        },
+        "edge": {
+            "id": {
+                "@type": "janusgraph:RelationIdentifier",
+                "@value": {
+                    "relationId": "21iuwx-2163go-off9-21dgy0"
+                }
+            },
+            "label": "COMMUNICATED_WITH",
+            "properties": {
+                "call_direction": "IC",
+                "remarks": "",
+                "day_of_call": "Tue",
+                "date_of_call": "17/12/2024",
+                "duration_sec": 28,
+                "imei": "867498060599931.0",
+                "imsi": "525055000995308.0",
+                "sub_telco": "SH",
+                "ans_time": "18:50:52"
+            }
+        },
+        "target": {
+            "id": 123240456,
+            "label": "mobile_device",
+            "properties": {
+                "Telephone": "86884577",
+                "pg_id": "86884577",
+                "type": "mobile_device"
+            }
+        }
+    },
+    {
+        "source": {
+            "id": 122896392,
+            "label": "person",
+            "properties": {
+                "Telephone": "88938177",
+                "pg_id": "25",
+                "Name": "Jacqueline Lee Mei Qi"
+            }
+        },
+        "edge": {
+            "id": {
+                "@type": "janusgraph:RelationIdentifier",
+                "@value": {
+                    "relationId": "21ircx-2163go-off9-21dk3s"
+                }
+            },
+            "label": "COMMUNICATED_WITH",
+            "properties": {
+                "remarks": "",
+                "date_of_call": "16/12/2024",
+                "ans_time": "14:53:02",
+                "imsi": "525055000995308.0",
+                "day_of_call": "Mon",
+                "sub_telco": "SH",
+                "duration_sec": 77,
+                "call_direction": "OG",
+                "imei": "867498060599931.0"
+            }
+        },
+        "target": {
+            "id": 123244552,
+            "label": "mobile_device",
+            "properties": {
+                "Telephone": "87860833",
+                "pg_id": "87860833",
+                "type": "mobile_device"
+            }
+        }
+    },
+    {
+        "source": {
+            "id": 122896392,
+            "label": "person",
+            "properties": {
+                "Telephone": "88938177",
+                "pg_id": "25",
+                "Name": "Jacqueline Lee Mei Qi"
+            }
+        },
+        "edge": {
+            "id": {
+                "@type": "janusgraph:RelationIdentifier",
+                "@value": {
+                    "relationId": "21i0w1-2163go-off9-21e6e0"
+                }
+            },
+            "label": "COMMUNICATED_WITH",
+            "properties": {
+                "ans_time": "10:51:58",
+                "day_of_call": "Sun",
+                "call_direction": "MT",
+                "date_of_call": "12/05/2024",
+                "imsi": "525055000995308.0",
+                "duration_sec": 0,
+                "sub_telco": "SH",
+                "imei": "867498060599931.0",
+                "remarks": ""
+            }
+        },
+        "target": {
+            "id": 123273432,
+            "label": "mobile_device",
+            "properties": {
+                "Telephone": "NTUCLink",
+                "pg_id": "NTUCLink",
+                "type": "mobile_device"
+            }
+        }
+    },
+    {
+        "source": {
+            "id": 122896392,
+            "label": "person",
+            "properties": {
+                "Telephone": "88938177",
+                "pg_id": "25",
+                "Name": "Jacqueline Lee Mei Qi"
+            }
+        },
+        "edge": {
+            "id": {
+                "@type": "janusgraph:RelationIdentifier",
+                "@value": {
+                    "relationId": "21i1a9-2163go-off9-21e9js"
+                }
+            },
+            "label": "COMMUNICATED_WITH",
+            "properties": {
+                "day_of_call": "Sun",
+                "remarks": "",
+                "call_direction": "IC",
+                "ans_time": "10:53:25",
+                "sub_telco": "SH",
+                "imsi": "525055000995308.0",
+                "imei": "867498060599931.0",
+                "duration_sec": 27,
+                "date_of_call": "12/05/2024"
+            }
+        },
+        "target": {
+            "id": 123277528,
+            "label": "mobile_device",
+            "properties": {
+                "Telephone": "97497311",
+                "pg_id": "97497311",
+                "type": "mobile_device"
+            }
+        }
+    },
+    {
+        "source": {
+            "id": 122896392,
+            "label": "person",
+            "properties": {
+                "Telephone": "88938177",
+                "pg_id": "25",
+                "Name": "Jacqueline Lee Mei Qi"
+            }
+        },
+        "edge": {
+            "id": {
+                "@type": "janusgraph:RelationIdentifier",
+                "@value": {
+                    "relationId": "21io75-2163go-off9-21ecpk"
+                }
+            },
+            "label": "COMMUNICATED_WITH",
+            "properties": {
+                "duration_sec": 26,
+                "remarks": "",
+                "sub_telco": "SH",
+                "day_of_call": "Mon",
+                "ans_time": "12:49:43",
+                "imsi": "525055000995308.0",
+                "imei": "867498060599931.0",
+                "date_of_call": "16/12/2024",
+                "call_direction": "IC"
+            }
+        },
+        "target": {
+            "id": 123281624,
+            "label": "mobile_device",
+            "properties": {
+                "Telephone": "83188733",
+                "pg_id": "83188733",
+                "type": "mobile_device"
+            }
+        }
+    },
+    {
+        "source": {
+            "id": 122896392,
+            "label": "person",
+            "properties": {
+                "Telephone": "88938177",
+                "pg_id": "25",
+                "Name": "Jacqueline Lee Mei Qi"
+            }
+        },
+        "edge": {
+            "id": {
+                "@type": "janusgraph:RelationIdentifier",
+                "@value": {
+                    "relationId": "21ivb5-2163go-off9-21efvc"
+                }
+            },
+            "label": "COMMUNICATED_WITH",
+            "properties": {
+                "duration_sec": 1800,
+                "remarks": "",
+                "sub_telco": "SH",
+                "day_of_call": "Tue",
+                "ans_time": "21:13:54",
+                "imsi": "525055000995308.0",
+                "imei": "867498060599931.0",
+                "date_of_call": "17/12/2024",
+                "call_direction": "OG"
+            }
+        },
+        "target": {
+            "id": 123285720,
+            "label": "mobile_device",
+            "properties": {
+                "Telephone": "97543455",
+                "pg_id": "97543455",
+                "type": "mobile_device"
+            }
+        }
+    },
+    {
+        "source": {
+            "id": 122896392,
+            "label": "person",
+            "properties": {
+                "Telephone": "88938177",
+                "pg_id": "25",
+                "Name": "Jacqueline Lee Mei Qi"
+            }
+        },
+        "edge": {
+            "id": {
+                "@type": "janusgraph:RelationIdentifier",
+                "@value": {
+                    "relationId": "21iw3l-2163go-off9-21efvc"
+                }
+            },
+            "label": "COMMUNICATED_WITH",
+            "properties": {
+                "day_of_call": "Tue",
+                "remarks": "",
+                "call_direction": "OG",
+                "ans_time": "22:13:54",
+                "sub_telco": "SH",
+                "imsi": "525055000995308.0",
+                "imei": "867498060599931.0",
+                "duration_sec": 526,
+                "date_of_call": "17/12/2024"
+            }
+        },
+        "target": {
+            "id": 123285720,
+            "label": "mobile_device",
+            "properties": {
+                "Telephone": "97543455",
+                "pg_id": "97543455",
+                "type": "mobile_device"
+            }
+        }
+    }
+]

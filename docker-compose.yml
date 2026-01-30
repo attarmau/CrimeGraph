@@ -1,0 +1,148 @@
+#version: '3.8'
+
+services:
+  # ----------------------------------------------------
+  # 1. POSTGRES SERVICE (Relational Data)
+  # ----------------------------------------------------
+  la_postgres_db:
+    image: postgres:16-alpine
+    container_name: la_postgres_db
+    environment:
+      POSTGRES_USER: ${DB_USER}
+      POSTGRES_DB: ${DB_NAME}
+      POSTGRES_PASSWORD: ${DB_PASS}
+    volumes:
+      # Initialization Scripts
+      - ./init_db:/docker-entrypoint-initdb.d
+      # Bind Mount for PostgreSQL Persistent Data
+      - ./docker_data/postgres:/var/lib/postgresql/data
+    networks:
+      - la.backend
+    ports:
+      - "${DB_PORT}:5432"
+    restart: always
+
+  # ----------------------------------------------------
+  # 2. CASSANDRA SERVICE (JanusGraph Storage Backend)
+  # ----------------------------------------------------
+  cassandra:
+    image: cassandra:3.11
+    container_name: cassandra
+    ports:
+      - "9042:9042" # Native CQL port
+    environment:
+      - CASSANDRA_START_RPC=true
+    volumes:
+      # Bind Mount for Cassandra Persistent Data
+      - ./docker_data/cassandra:/var/lib/cassandra
+    networks:
+      - la.backend
+    healthcheck:
+      test: [ "CMD-SHELL", "[ $$(nodetool status | grep -c 'UN') -gt 0 ]" ]
+      interval: 30s
+      timeout: 10s
+      retries: 5
+      start_period: 30s
+    restart: always
+
+  # ----------------------------------------------------
+  # 3. ELASTICSEARCH SERVICE (JanusGraph Index Backend)
+  # ----------------------------------------------------
+  elasticsearch:
+    image: elasticsearch:7.17.22
+    container_name: elasticsearch
+    ports:
+      - "9200:9200" # HTTP REST API port
+      - "9300:9300" # Node communication port
+    environment:
+      - discovery.type=single-node
+      - ES_JAVA_OPTS=-Xms512m -Xmx512m
+      - ELASTIC_SEARCH_USERNAME=janusgraph
+      - ELASTIC_SEARCH_PASSWORD=janusgraph
+      - indices.breaker.total.use_real_memory=false
+    ulimits:
+      memlock:
+        soft: -1
+        hard: -1
+    volumes:
+      # Bind Mount for Elasticsearch Persistent Data
+      - ./docker_data/elasticsearch:/usr/share/elasticsearch/data
+    networks:
+      - la.backend
+    healthcheck:
+      test: [ "CMD", "curl", "-f", "http://localhost:9200/_cat/health" ]
+      interval: 30s
+      timeout: 10s
+      retries: 5
+      start_period: 30s
+    restart: always
+
+  # ----------------------------------------------------
+  # 4. JANUSGRAPH SERVER SERVICE (Gremlin Server)
+  # ----------------------------------------------------
+  janusgraph:
+    image: janusgraph/janusgraph:latest
+    container_name: janusgraph
+    ports:
+      - "8182:8182" # Gremlin Server endpoint
+    environment:
+      JANUS_PROPS_TEMPLATE: cql-es
+      storage.hostname: cassandra
+      index.search.hostname: elasticsearch
+      index.search.elasticsearch.http.auth.basic.username: janusgraph
+      index.search.elasticsearch.http.auth.basic.password: janusgraph
+
+    networks:
+      - la.backend
+
+    depends_on:
+      cassandra:
+        condition: service_healthy
+      elasticsearch:
+        condition: service_healthy
+    restart: always
+  # ----------------------------------------------------
+  # 5. INVESTIGATION API SERVICE (REST API)
+  # ----------------------------------------------------
+  la_investigation_api:
+    build:
+      context: investigation_api
+      dockerfile: ./Dockerfile
+    image: la.investigation.api:1.0.0
+    profiles: [ "production" ]
+    container_name: la_investigation_api
+    restart: unless-stopped
+    ports:
+      - "8056:8056"
+    volumes:
+      - ./logs/investigation-api:/app/logs
+    user: "appuser"
+    environment:
+      - DB_HOST=la_postgres_db
+      - DB_NAME=${DB_NAME}
+      - DB_USER=${DB_USER}
+      - DB_PASS=${DB_PASS}
+      - DB_PORT=${DB_PORT}
+      - JANUSGRAPH_URL=ws://janusgraph:8182/gremlin
+      - REDIS_URL=${EXTERNAL_IP}
+      - REDIS_PORT=${REDIS_PORT}
+    networks:
+      - la.backend
+    depends_on:
+      - janusgraph
+    healthcheck:
+      # Use curl to check the service's internal port and a /health endpoint.
+      # The -f flag ensures a non-2xx/3xx HTTP status causes a failure.
+      test: [ "CMD-SHELL", "curl -f http://localhost:8056/liveness || exit 1" ]
+      interval: 30s # Check every 15 seconds
+      timeout: 5s # Wait up to 5 seconds for a response
+      retries: 3 # Mark as unhealthy after 3 consecutive failures
+      start_period: 30s # Give the container 30s to start up before checking
+
+# ----------------------------------------------------
+# VOLUMES (Empty as bind mounts are used)
+# ----------------------------------------------------
+volumes: {}
+networks:
+  la.backend:
+    external: true # Tells Docker this network already exists

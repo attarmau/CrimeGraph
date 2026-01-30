@@ -1,0 +1,40 @@
+{
+    "search_id": "80",
+    "total_occupants": 4,
+    "location_details": {
+        "carpark_name": "WHIZKID PRESCHOOL CENTER PTE LTD MSCP",
+        "building_name": "WHIZKID PRESCHOOL CENTER PTE LTD",
+        "building_type": "Multi Storey Car Park (MSCP)",
+        "address": "89, MARINE PARADE CENTRAL, 440089"
+    },
+    "occupants": [
+        {
+            "person_id": "1",
+            "person_name": "Lim Wei Sheng",
+            "vehicle_reg": "SKE2145P",
+            "entry": "2025-11-01 08:01:00",
+            "exit": "2025-11-01 08:20:00"
+        },
+        {
+            "person_id": "1",
+            "person_name": "Lim Wei Sheng",
+            "vehicle_reg": "SKE2145P",
+            "entry": "2025-11-02 07:55:00",
+            "exit": "2025-11-02 08:10:00"
+        },
+        {
+            "person_id": "1",
+            "person_name": "Lim Wei Sheng",
+            "vehicle_reg": "SKE2145P",
+            "entry": "2025-11-03 08:01:00",
+            "exit": "2025-11-03 08:16:00"
+        },
+        {
+            "person_id": "5",
+            "person_name": "Tan Jia Hui",
+            "vehicle_reg": "SKX5520G",
+            "entry": "2025-11-01 07:50:00",
+            "exit": "2025-11-01 08:10:00"
+        }
+    ]
+}

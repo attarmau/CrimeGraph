@@ -1,0 +1,1240 @@
+{
+	"info": {
+		"_postman_id": "cd9e6369-477c-4826-9b38-2e40b2978406",
+		"name": "Link Analysis",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "3814568"
+	},
+	"item": [
+		{
+			"name": "Basic",
+			"item": [
+				{
+					"name": "Get All Person",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{API_SERVER}}/api/v1/entities/person?page=1&limit=100",
+							"host": [
+								"{{API_SERVER}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"entities",
+								"person"
+							],
+							"query": [
+								{
+									"key": "page",
+									"value": "1"
+								},
+								{
+									"key": "limit",
+									"value": "100"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get All Person by Id",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{API_SERVER}}/api/v1/person/1",
+							"host": [
+								"{{API_SERVER}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"person",
+								"1"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get All Person by Telephone",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{API_SERVER}}/api/v1/person/telephone/98235000",
+							"host": [
+								"{{API_SERVER}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"person",
+								"telephone",
+								"98235000"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get All Vehicles",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{API_SERVER}}/api/v1/entities/vehicle",
+							"host": [
+								"{{API_SERVER}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"entities",
+								"vehicle"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get All Places",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{API_SERVER}}/api/v1/entities/place",
+							"host": [
+								"{{API_SERVER}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"entities",
+								"place"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get All Projects",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{API_SERVER}}/api/v1/entities/project",
+							"host": [
+								"{{API_SERVER}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"entities",
+								"project"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get All Telcos",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{API_SERVER}}/api/v1/entities/telco",
+							"host": [
+								"{{API_SERVER}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"entities",
+								"telco"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get All Missions",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{API_SERVER}}/api/v1/entities/mission",
+							"host": [
+								"{{API_SERVER}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"entities",
+								"mission"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get All Dyn List",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{API_SERVER}}/api/v1/entities/dyn_list",
+							"host": [
+								"{{API_SERVER}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"entities",
+								"dyn_list"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get Person -> Places",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{API_SERVER}}/api/v1/person/1/places",
+							"host": [
+								"{{API_SERVER}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"person",
+								"1",
+								"places"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get Person -> Vehicles",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{API_SERVER}}/api/v1/person/1/vehicles",
+							"host": [
+								"{{API_SERVER}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"person",
+								"1",
+								"vehicles"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get Person -> Projects",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{API_SERVER}}/api/v1/person/1/projects",
+							"host": [
+								"{{API_SERVER}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"person",
+								"1",
+								"projects"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get Person -> IMEI (Phone)",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{API_SERVER}}/api/v1/person/1/imei",
+							"host": [
+								"{{API_SERVER}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"person",
+								"1",
+								"imei"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get Person -> IMSI {SIM)",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{API_SERVER}}/api/v1/person/1/imsi",
+							"host": [
+								"{{API_SERVER}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"person",
+								"1",
+								"imsi"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get Person -> MSISDN (Subcription)",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{API_SERVER}}/api/v1/person/1/msisdn",
+							"host": [
+								"{{API_SERVER}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"person",
+								"1",
+								"msisdn"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get Person -> Missions",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{API_SERVER}}/api/v1/person/1/missions",
+							"host": [
+								"{{API_SERVER}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"person",
+								"1",
+								"missions"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get Person -> Calls",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{API_SERVER}}/api/v1/person/1/calls",
+							"host": [
+								"{{API_SERVER}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"person",
+								"1",
+								"calls"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get Person -> Relationships",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{API_SERVER}}/api/v1/person/1/relationships",
+							"host": [
+								"{{API_SERVER}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"person",
+								"1",
+								"relationships"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get Person -> Relationships -> Person",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{API_SERVER}}/api/v1/person/5/relationship/2",
+							"host": [
+								"{{API_SERVER}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"person",
+								"5",
+								"relationship",
+								"2"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get Carpark-> Occupant",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{API_SERVER}}/api/v1/location/carpark/2/occupants",
+							"host": [
+								"{{API_SERVER}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"location",
+								"carpark",
+								"2",
+								"occupants"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get Carpark-> Occupant 2",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{API_SERVER}}/api/v1/location/building/80/occupants",
+							"host": [
+								"{{API_SERVER}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"location",
+								"building",
+								"80",
+								"occupants"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get Shortest Path Person",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{API_SERVER}}/api/v1/person/1/path-to/2?depth=4",
+							"host": [
+								"{{API_SERVER}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"person",
+								"1",
+								"path-to",
+								"2"
+							],
+							"query": [
+								{
+									"key": "depth",
+									"value": "4"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Update Person Property",
+					"request": {
+						"method": "PATCH",
+						"header": [],
+						"url": {
+							"raw": "{{API_SERVER}}/api/v1/person/1/property?property=is_suspect&value=false",
+							"host": [
+								"{{API_SERVER}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"person",
+								"1",
+								"property"
+							],
+							"query": [
+								{
+									"key": "property",
+									"value": "is_suspect"
+								},
+								{
+									"key": "value",
+									"value": "false"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get Activity Logs",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{API_SERVER}}/api/v1/activity-logs?page=2&limit=20",
+							"host": [
+								"{{API_SERVER}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"activity-logs"
+							],
+							"query": [
+								{
+									"key": "page",
+									"value": "2"
+								},
+								{
+									"key": "limit",
+									"value": "20"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Flush Cache",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"url": {
+							"raw": "{{API_SERVER}}/api/v1/cache/flush",
+							"host": [
+								"{{API_SERVER}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"cache",
+								"flush"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get Settings",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{API_SERVER}}/api/v1/settings/node-configs",
+							"host": [
+								"{{API_SERVER}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"settings",
+								"node-configs"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Save Settings",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "[\r\n    {\r\n      \"node_type\": \"person\",\r\n      \"label\": \"Person\",\r\n      \"color\": \"#3b82f6\",\r\n      \"shape\": \"circle\",\r\n      \"size\": 20\r\n    },\r\n    {\r\n      \"node_type\": \"building\",\r\n      \"label\": \"Building\",\r\n      \"color\": \"#10b981\",\r\n      \"shape\": \"square\",\r\n      \"size\": 18\r\n    },\r\n    {\r\n      \"node_type\": \"vehicle\",\r\n      \"label\": \"Vehicle\",\r\n      \"color\": \"#f59e0b\",\r\n      \"shape\": \"diamond\",\r\n      \"size\": 16\r\n    }\r\n  ]",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{API_SERVER}}/api/v1/settings/node-configs",
+							"host": [
+								"{{API_SERVER}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"settings",
+								"node-configs"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Elastic",
+			"item": [
+				{
+					"name": "Elasticsearch Increase Watermark",
+					"request": {
+						"method": "PUT",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"persistent\": {\r\n    \"cluster.routing.allocation.disk.watermark.low\": \"90%\",\r\n    \"cluster.routing.allocation.disk.watermark.high\": \"95%\",\r\n    \"cluster.routing.allocation.disk.watermark.flood_stage\": \"97%\"\r\n  }\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{ES_SERVER}}/_cluster/settings",
+							"host": [
+								"{{ES_SERVER}}"
+							],
+							"path": [
+								"_cluster",
+								"settings"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Elasticsearch Health Check",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "{{ES_SERVER}}/_cat/health?v",
+							"host": [
+								"{{ES_SERVER}}"
+							],
+							"path": [
+								"_cat",
+								"health"
+							],
+							"query": [
+								{
+									"key": "v",
+									"value": null
+								}
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Dashboard",
+			"item": [
+				{
+					"name": "Get Cluster Coefficent",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{API_SERVER}}/api/v1/dashboard/clustering-coefficient",
+							"host": [
+								"{{API_SERVER}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"dashboard",
+								"clustering-coefficient"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Refresh Cluster Coefficent",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"url": {
+							"raw": "{{API_SERVER}}/api/v1/dashboard/clustering-coefficient/refresh",
+							"host": [
+								"{{API_SERVER}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"dashboard",
+								"clustering-coefficient",
+								"refresh"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get Centrality",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{API_SERVER}}/api/v1/dashboard/centrality",
+							"host": [
+								"{{API_SERVER}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"dashboard",
+								"centrality"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Refresh Centrality",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"url": {
+							"raw": "{{API_SERVER}}/api/v1/dashboard/centrality/refresh",
+							"host": [
+								"{{API_SERVER}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"dashboard",
+								"centrality",
+								"refresh"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get High Risk Targets",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{API_SERVER}}/api/v1/dashboard/high-risk-targets",
+							"host": [
+								"{{API_SERVER}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"dashboard",
+								"high-risk-targets"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get Network Overview",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{API_SERVER}}/api/v1/dashboard/network-overview",
+							"host": [
+								"{{API_SERVER}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"dashboard",
+								"network-overview"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Summary",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{API_SERVER}}/api/v1/dashboard/summary",
+							"host": [
+								"{{API_SERVER}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"dashboard",
+								"summary"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Top Inflencers",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{API_SERVER}}/api/v1/dashboard/top-influencers?limit=3",
+							"host": [
+								"{{API_SERVER}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"dashboard",
+								"top-influencers"
+							],
+							"query": [
+								{
+									"key": "limit",
+									"value": "3"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Most Visited Places",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{API_SERVER}} /api/v1/dashboard/top-visited-places?limit=10",
+							"host": [
+								"{{API_SERVER}} "
+							],
+							"path": [
+								"api",
+								"v1",
+								"dashboard",
+								"top-visited-places"
+							],
+							"query": [
+								{
+									"key": "limit",
+									"value": "10"
+								}
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Phase 1",
+			"item": [
+				{
+					"name": "Overview",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{API_SERVER}}/api/v1/investigation/phase1/overview/1",
+							"host": [
+								"{{API_SERVER}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"investigation",
+								"phase1",
+								"overview",
+								"1"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Network Graph",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{API_SERVER}}/api/v1/investigation/phase1/network-graph/2",
+							"host": [
+								"{{API_SERVER}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"investigation",
+								"phase1",
+								"network-graph",
+								"2"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Degree Analysis",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "localhost:8056/api/v1/investigation/phase1/degree-analysis/2?depth=4",
+							"host": [
+								"localhost"
+							],
+							"port": "8056",
+							"path": [
+								"api",
+								"v1",
+								"investigation",
+								"phase1",
+								"degree-analysis",
+								"2"
+							],
+							"query": [
+								{
+									"key": "depth",
+									"value": "4"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Timeline",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{API_SERVER}}/api/v1/investigation/phase1/timeline/2",
+							"host": [
+								"{{API_SERVER}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"investigation",
+								"phase1",
+								"timeline",
+								"2"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Connections",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{API_SERVER}}/api/v1/investigation/phase1/connections/2",
+							"host": [
+								"{{API_SERVER}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"investigation",
+								"phase1",
+								"connections",
+								"2"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Phase 2",
+			"item": [
+				{
+					"name": "Communication Patterns",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{API_SERVER}}/api/v1/investigation/phase2/communication-patterns/2",
+							"host": [
+								"{{API_SERVER}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"investigation",
+								"phase2",
+								"communication-patterns",
+								"2"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Location Patterns",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{API_SERVER}}/api/v1/investigation/phase2/location-patterns/2",
+							"host": [
+								"{{API_SERVER}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"investigation",
+								"phase2",
+								"location-patterns",
+								"2"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Temporal Patterns",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{API_SERVER}}/api/v1/investigation/phase2/temporal-patterns/2",
+							"host": [
+								"{{API_SERVER}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"investigation",
+								"phase2",
+								"temporal-patterns",
+								"2"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Associate Patterns",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{API_SERVER}}/api/v1/investigation/phase2/association-patterns/2",
+							"host": [
+								"{{API_SERVER}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"investigation",
+								"phase2",
+								"association-patterns",
+								"2"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Parking History",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{API_SERVER}}/api/v1/investigation/phase2/parking-history/1",
+							"host": [
+								"{{API_SERVER}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"investigation",
+								"phase2",
+								"parking-history",
+								"1"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Co-conspirators Predictive Risk",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{API_SERVER}}/api/v1/investigation/phase2/co-conspirators",
+							"host": [
+								"{{API_SERVER}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"investigation",
+								"phase2",
+								"co-conspirators"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Stalking Predictive Risk",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{API_SERVER}}/api/v1/investigation/phase2/stalking-patterns",
+							"host": [
+								"{{API_SERVER}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"investigation",
+								"phase2",
+								"stalking-patterns"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Connected Cells Predictive Risk",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{API_SERVER}}/api/v1/investigation/phase2/connected-cells",
+							"host": [
+								"{{API_SERVER}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"investigation",
+								"phase2",
+								"connected-cells"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Phase 3",
+			"item": [
+				{
+					"name": "Risk Assessment",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{API_SERVER}}/api/v1/investigation/phase3/risk-assessment/2",
+							"host": [
+								"{{API_SERVER}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"investigation",
+								"phase3",
+								"risk-assessment",
+								"2"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Comparative Analysis",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{API_SERVER}}/api/v1/investigation/phase3/comparative-analysis/2",
+							"host": [
+								"{{API_SERVER}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"investigation",
+								"phase3",
+								"comparative-analysis",
+								"2"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		}
+	]
+}
